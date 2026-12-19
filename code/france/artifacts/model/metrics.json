@@ -1,0 +1,212 @@
+{
+  "heuristic": {
+    "calibration": {
+      "threshold": 0.78,
+      "gate": 0.0,
+      "macro_f05": 0.7673429686561705
+    },
+    "audit": {
+      "all": {
+        "macro_f05": 0.7654794972161849,
+        "macro_precision": 0.8315881479745302,
+        "macro_recall": 0.6584313189317291,
+        "singleton_accuracy": 0.6527777777777778,
+        "nonsingleton_f05": 0.7725540602498078,
+        "anchors": 1219,
+        "singleton_count": 72,
+        "threshold": 0.78,
+        "gate": 0.0
+      },
+      "india": {
+        "macro_f05": 0.6743233873134431,
+        "macro_precision": 0.7604574194823158,
+        "macro_recall": 0.5441933412369097,
+        "singleton_accuracy": 0.6285714285714286,
+        "nonsingleton_f05": 0.6779057554476053,
+        "anchors": 482,
+        "singleton_count": 35,
+        "threshold": 0.78,
+        "gate": 0.0
+      },
+      "us": {
+        "macro_f05": 0.8250958404632966,
+        "macro_precision": 0.8781078374361956,
+        "macro_recall": 0.7331432663522216,
+        "singleton_accuracy": 0.6756756756756757,
+        "nonsingleton_f05": 0.8329937634592139,
+        "anchors": 737,
+        "singleton_count": 37,
+        "threshold": 0.78,
+        "gate": 0.0
+      }
+    }
+  },
+  "basic": {
+    "calibration": {
+      "threshold": 0.63,
+      "gate": 0.73,
+      "macro_f05": 0.8684871365535647
+    },
+    "audit": {
+      "all": {
+        "macro_f05": 0.865799753188366,
+        "macro_precision": 0.9254889513913304,
+        "macro_recall": 0.7495208146151541,
+        "singleton_accuracy": 0.9583333333333334,
+        "nonsingleton_f05": 0.859991193667496,
+        "anchors": 1219,
+        "singleton_count": 72,
+        "threshold": 0.63,
+        "gate": 0.73
+      },
+      "india": {
+        "macro_f05": 0.8122824632676665,
+        "macro_precision": 0.8871171705196601,
+        "macro_recall": 0.6730710333926101,
+        "singleton_accuracy": 0.9714285714285714,
+        "nonsingleton_f05": 0.7998213586018238,
+        "anchors": 482,
+        "singleton_count": 35,
+        "threshold": 0.63,
+        "gate": 0.73
+      },
+      "us": {
+        "macro_f05": 0.9008002060265979,
+        "macro_precision": 0.9505842002110658,
+        "macro_recall": 0.799519178996791,
+        "singleton_accuracy": 0.9459459459459459,
+        "nonsingleton_f05": 0.8984139312022897,
+        "anchors": 737,
+        "singleton_count": 37,
+        "threshold": 0.63,
+        "gate": 0.73
+      }
+    }
+  },
+  "no_numeric": {
+    "calibration": {
+      "threshold": 0.6,
+      "gate": 0.0,
+      "macro_f05": 0.8863766038712216
+    },
+    "audit": {
+      "all": {
+        "macro_f05": 0.8901811333985777,
+        "macro_precision": 0.9390054298996053,
+        "macro_recall": 0.7949578108519864,
+        "singleton_accuracy": 0.875,
+        "nonsingleton_f05": 0.8911340903337979,
+        "anchors": 1219,
+        "singleton_count": 72,
+        "threshold": 0.6,
+        "gate": 0.0
+      },
+      "india": {
+        "macro_f05": 0.8411143740559024,
+        "macro_precision": 0.9030576961074886,
+        "macro_recall": 0.7249728314562339,
+        "singleton_accuracy": 0.8571428571428571,
+        "nonsingleton_f05": 0.8398593474159842,
+        "anchors": 482,
+        "singleton_count": 35,
+        "threshold": 0.6,
+        "gate": 0.0
+      },
+      "us": {
+        "macro_f05": 0.9222709271613584,
+        "macro_precision": 0.9625153453511662,
+        "macro_recall": 0.8407281772953414,
+        "singleton_accuracy": 0.8918918918918919,
+        "nonsingleton_f05": 0.9238766761684589,
+        "anchors": 737,
+        "singleton_count": 37,
+        "threshold": 0.6,
+        "gate": 0.0
+      }
+    }
+  },
+  "no_script": {
+    "calibration": {
+      "threshold": 0.71,
+      "gate": 0.0,
+      "macro_f05": 0.8919673118529514
+    },
+    "audit": {
+      "all": {
+        "macro_f05": 0.897799384006362,
+        "macro_precision": 0.9480985585374428,
+        "macro_recall": 0.7970988450069664,
+        "singleton_accuracy": 0.9305555555555556,
+        "nonsingleton_f05": 0.8957431988698825,
+        "anchors": 1219,
+        "singleton_count": 72,
+        "threshold": 0.71,
+        "gate": 0.0
+      },
+      "india": {
+        "macro_f05": 0.8491200680437085,
+        "macro_precision": 0.9133274056510572,
+        "macro_recall": 0.7234464532701047,
+        "singleton_accuracy": 0.9142857142857143,
+        "nonsingleton_f05": 0.844017612521404,
+        "anchors": 482,
+        "singleton_count": 35,
+        "threshold": 0.71,
+        "gate": 0.0
+      },
+      "us": {
+        "macro_f05": 0.9296357887472015,
+        "macro_precision": 0.9708389868837631,
+        "macro_recall": 0.8452677090736792,
+        "singleton_accuracy": 0.9459459459459459,
+        "nonsingleton_f05": 0.9287736804381248,
+        "anchors": 737,
+        "singleton_count": 37,
+        "threshold": 0.71,
+        "gate": 0.0
+      }
+    }
+  },
+  "full": {
+    "calibration": {
+      "threshold": 0.67,
+      "gate": 0.77,
+      "macro_f05": 0.8920512504453955
+    },
+    "audit": {
+      "all": {
+        "macro_f05": 0.8991719430303592,
+        "macro_precision": 0.947900308605805,
+        "macro_recall": 0.800524760081774,
+        "singleton_accuracy": 0.9722222222222222,
+        "nonsingleton_f05": 0.8945863980418552,
+        "anchors": 1219,
+        "singleton_count": 72,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "india": {
+        "macro_f05": 0.8494119212491024,
+        "macro_precision": 0.9111835605611539,
+        "macro_recall": 0.7280848646512547,
+        "singleton_accuracy": 0.9714285714285714,
+        "nonsingleton_f05": 0.8398580448368397,
+        "anchors": 482,
+        "singleton_count": 35,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "us": {
+        "macro_f05": 0.9317151323092816,
+        "macro_precision": 0.9719131614654002,
+        "macro_recall": 0.8479006482737826,
+        "singleton_accuracy": 0.972972972972973,
+        "nonsingleton_f05": 0.9295343607313437,
+        "anchors": 737,
+        "singleton_count": 37,
+        "threshold": 0.67,
+        "gate": 0.77
+      }
+    }
+  }
+}

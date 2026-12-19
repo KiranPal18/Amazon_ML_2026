@@ -1,0 +1,2844 @@
+{
+  "anchors": {
+    "france": 32,
+    "india": 32,
+    "us": 32
+  },
+  "queries": 472,
+  "old_seconds": 2.3888657997595146,
+  "join_seconds": 1.396992500172928,
+  "details": [
+    {
+      "country": "us",
+      "old_seconds": 0.0026991000049747527,
+      "join_seconds": 0.0008929999894462526,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0044861999922432005,
+      "join_seconds": 0.0024857999524101615,
+      "count": 5
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.11658949998673052,
+      "join_seconds": 0.008466999977827072,
+      "count": 26
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0024563000188209116,
+      "join_seconds": 0.0009749999735504389,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0010168000007979572,
+      "join_seconds": 0.00032110000029206276,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0008441000245511532,
+      "join_seconds": 0.0004966000560671091,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0025814000400714576,
+      "join_seconds": 0.0008836999768391252,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0052072000107727945,
+      "join_seconds": 0.00430699996650219,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001399400003720075,
+      "join_seconds": 0.0004523000097833574,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000757400004658848,
+      "join_seconds": 0.0003253000322729349,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009843999869190156,
+      "join_seconds": 0.0004558999789878726,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0029248999780975282,
+      "join_seconds": 0.003424599999561906,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.021391100017353892,
+      "join_seconds": 0.0075097999651916325,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009415000095032156,
+      "join_seconds": 0.0005235000280663371,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0014103999710641801,
+      "join_seconds": 0.0003924000193364918,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.008454299997538328,
+      "join_seconds": 0.007829999958630651,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.032092199951875955,
+      "join_seconds": 0.007215099991299212,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.002333100012037903,
+      "join_seconds": 0.0008480999968014657,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.000679299992043525,
+      "join_seconds": 0.0006598999607376754,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002032000047620386,
+      "join_seconds": 0.002644799998961389,
+      "count": 7
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0017075000214390457,
+      "join_seconds": 0.0039947000332176685,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0012008000048808753,
+      "join_seconds": 0.000625200045760721,
+      "count": 7
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0013933000154793262,
+      "join_seconds": 0.00044440000783652067,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0021465999889187515,
+      "join_seconds": 0.0033298000344075263,
+      "count": 8
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0019355000113137066,
+      "join_seconds": 0.00268320000031963,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.003881499986164272,
+      "join_seconds": 0.0015522000030614436,
+      "count": 3
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.07593210000777617,
+      "join_seconds": 0.001465699984692037,
+      "count": 4
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0025741999852471054,
+      "join_seconds": 0.0011350000277161598,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0014954000362195075,
+      "join_seconds": 0.0019785999902524054,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0004477999755181372,
+      "join_seconds": 0.00033730000723153353,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004513900028541684,
+      "join_seconds": 0.006282699992880225,
+      "count": 20
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.03586990002077073,
+      "join_seconds": 0.009815800003707409,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0010492999572306871,
+      "join_seconds": 0.0010063000372610986,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000458099995739758,
+      "join_seconds": 0.0002694000140763819,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006640000501647592,
+      "join_seconds": 0.00035390001721680164,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0022001999896019697,
+      "join_seconds": 0.005162800021935254,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.02982749999500811,
+      "join_seconds": 0.011722799972631037,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0017082999693229795,
+      "join_seconds": 0.0005818000063300133,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0004126999992877245,
+      "join_seconds": 0.0003225000109523535,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.000831899989861995,
+      "join_seconds": 0.00037180003710091114,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0035534999915398657,
+      "join_seconds": 0.005644099961500615,
+      "count": 17
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.015510400000493973,
+      "join_seconds": 0.007673600048292428,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.005362500029150397,
+      "join_seconds": 0.012682300002779812,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0008935999940149486,
+      "join_seconds": 0.00036589999217540026,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0016379000153392553,
+      "join_seconds": 0.000582900014705956,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0012465000036172569,
+      "join_seconds": 0.0017420999938622117,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0012484000180847943,
+      "join_seconds": 0.0034651000169105828,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0011165000032633543,
+      "join_seconds": 0.0006043000030331314,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009629999985918403,
+      "join_seconds": 0.00032539997482672334,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006276000058278441,
+      "join_seconds": 0.0003573999856598675,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.004094300034921616,
+      "join_seconds": 0.0066229000221937895,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.012528099992778152,
+      "join_seconds": 0.005634400004055351,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0034088999964296818,
+      "join_seconds": 0.0023951000184752047,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0008308999822475016,
+      "join_seconds": 0.00034410000080242753,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007972000166773796,
+      "join_seconds": 0.00035339995520189404,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.006366999994497746,
+      "join_seconds": 0.008571700018364936,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.007673799991607666,
+      "join_seconds": 0.0051499999826774,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.00325220002559945,
+      "join_seconds": 0.004919799976050854,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0015075000119395554,
+      "join_seconds": 0.003954199957661331,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0010645000147633255,
+      "join_seconds": 0.0039712999714538455,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0020975000225007534,
+      "join_seconds": 0.0007825000211596489,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.029991199960932136,
+      "join_seconds": 0.004995400027837604,
+      "count": 8
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007935999892652035,
+      "join_seconds": 0.000598000013269484,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0015141000039875507,
+      "join_seconds": 0.001567400002386421,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.000624900043476373,
+      "join_seconds": 0.0003510999958962202,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0018840000266209245,
+      "join_seconds": 0.00184009998338297,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.015765399963129312,
+      "join_seconds": 0.00953870004741475,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001227900036610663,
+      "join_seconds": 0.0007065999670885503,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006153999711386859,
+      "join_seconds": 0.00028249999741092324,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001236499985679984,
+      "join_seconds": 0.0003961999900639057,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004454799985978752,
+      "join_seconds": 0.008380800019949675,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.025668199989013374,
+      "join_seconds": 0.011156300024595112,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0032473999890498817,
+      "join_seconds": 0.0018257999909110367,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015024999738670886,
+      "join_seconds": 0.0003853000234812498,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0004390999674797058,
+      "join_seconds": 0.00033250002888962626,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012956000282429159,
+      "join_seconds": 0.00221060001058504,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0035898000351153314,
+      "join_seconds": 0.004113900009542704,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001715900027193129,
+      "join_seconds": 0.0005267999949865043,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0003446000046096742,
+      "join_seconds": 0.00026290002278983593,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0007972000166773796,
+      "join_seconds": 0.00034659996163100004,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00303129997337237,
+      "join_seconds": 0.0022695999941788614,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.006865300005301833,
+      "join_seconds": 0.005422899965196848,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015850999625399709,
+      "join_seconds": 0.0007957000052556396,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0007336999988183379,
+      "join_seconds": 0.00030829996103420854,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012933999532833695,
+      "join_seconds": 0.001109900011215359,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001053699990734458,
+      "join_seconds": 0.00036750000435858965,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.062362900003790855,
+      "join_seconds": 0.0024535999982617795,
+      "count": 4
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0004393000272102654,
+      "join_seconds": 0.00031919998582452536,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0009309999877586961,
+      "join_seconds": 0.0003225000109523535,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0015124999918043613,
+      "join_seconds": 0.0028475000290200114,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.003914300003089011,
+      "join_seconds": 0.0045205000205896795,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.04601390002062544,
+      "join_seconds": 0.007478799961972982,
+      "count": 16
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0022512999712489545,
+      "join_seconds": 0.0007824000203981996,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001512999995611608,
+      "join_seconds": 0.0007270000060088933,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0004790000384673476,
+      "join_seconds": 0.0002958999830298126,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.003530499991029501,
+      "join_seconds": 0.008355800004210323,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.008737500000279397,
+      "join_seconds": 0.005967200035229325,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0008558999979868531,
+      "join_seconds": 0.0005393000319600105,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.00038629997288808227,
+      "join_seconds": 0.00026560004334896803,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007004999788478017,
+      "join_seconds": 0.00033680000342428684,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0035689000505954027,
+      "join_seconds": 0.004419200005941093,
+      "count": 18
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0052281999960541725,
+      "join_seconds": 0.0024219999904744327,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0013827999937348068,
+      "join_seconds": 0.0006684000254608691,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007063000230118632,
+      "join_seconds": 0.00030559999868273735,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012530999956652522,
+      "join_seconds": 0.0015198999899439514,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.005149899981915951,
+      "join_seconds": 0.0061367999878712,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.05338499997742474,
+      "join_seconds": 0.00527889997465536,
+      "count": 15
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0008480000542476773,
+      "join_seconds": 0.0006161000346764922,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0010640999535098672,
+      "join_seconds": 0.0003692000173032284,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.000560399959795177,
+      "join_seconds": 0.0002835000050254166,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.033182599989231676,
+      "join_seconds": 0.003630799998063594,
+      "count": 8
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0008950000046752393,
+      "join_seconds": 0.0005155999679118395,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0002961999853141606,
+      "join_seconds": 0.00031380000291392207,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0003999999607913196,
+      "join_seconds": 0.00035310001112520695,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0014088000170886517,
+      "join_seconds": 0.0016228000167757273,
+      "count": 4
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.03864080004859716,
+      "join_seconds": 0.007814500015228987,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000615699973423034,
+      "join_seconds": 0.0003760000108741224,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00042890000622719526,
+      "join_seconds": 0.00025260000256821513,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00073640001937747,
+      "join_seconds": 0.0004017999744974077,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0026652999804355204,
+      "join_seconds": 0.005099300004076213,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00315579999005422,
+      "join_seconds": 0.0031479999888688326,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0013729000347666442,
+      "join_seconds": 0.0006455999682657421,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006536999717354774,
+      "join_seconds": 0.00028710003243759274,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006626999820582569,
+      "join_seconds": 0.0003616000176407397,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.003074800013564527,
+      "join_seconds": 0.006812300009187311,
+      "count": 17
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.017776800028514117,
+      "join_seconds": 0.007608299958519638,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0023535999935120344,
+      "join_seconds": 0.0012987000518478453,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006749999593012035,
+      "join_seconds": 0.00028450001263991,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006629999843426049,
+      "join_seconds": 0.00040249997982755303,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0022585999686270952,
+      "join_seconds": 0.002806900010909885,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0038807999808341265,
+      "join_seconds": 0.0022370999795384705,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0008817000198177993,
+      "join_seconds": 0.0004681000136770308,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0004153999616391957,
+      "join_seconds": 0.00029500003438442945,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012524999910965562,
+      "join_seconds": 0.0027593999984674156,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.004040500032715499,
+      "join_seconds": 0.009372400003485382,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.01711570000043139,
+      "join_seconds": 0.004681999969761819,
+      "count": 15
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0015511999954469502,
+      "join_seconds": 0.0006685000262223184,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001401200017426163,
+      "join_seconds": 0.0007415000000037253,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0021431000204756856,
+      "join_seconds": 0.005868699983693659,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0015447000041604042,
+      "join_seconds": 0.0025459000025875866,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.024081299954559654,
+      "join_seconds": 0.009347899991553277,
+      "count": 25
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.06434099999023601,
+      "join_seconds": 0.007214299985207617,
+      "count": 11
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0009451999794691801,
+      "join_seconds": 0.002710500033572316,
+      "count": 13
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0020439999643713236,
+      "join_seconds": 0.0019336999976076186,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.004467499966267496,
+      "join_seconds": 0.0010077999904751778,
+      "count": 5
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012787000159732997,
+      "join_seconds": 0.0007256000535562634,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0022482999484054744,
+      "join_seconds": 0.011693400039803237,
+      "count": 13
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007097999914549291,
+      "join_seconds": 0.0003401999711059034,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0027877999818883836,
+      "join_seconds": 0.008313899976201355,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.020575599977746606,
+      "join_seconds": 0.0073720000218600035,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0024357999791391194,
+      "join_seconds": 0.0008716000011190772,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.000715400034096092,
+      "join_seconds": 0.0003051000530831516,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0013801000313833356,
+      "join_seconds": 0.001837399962823838,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0030513000092469156,
+      "join_seconds": 0.003579899959731847,
+      "count": 10
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.031434500007890165,
+      "join_seconds": 0.0026742999907583,
+      "count": 11
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0014659000444225967,
+      "join_seconds": 0.0005563999875448644,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.004085199965629727,
+      "join_seconds": 0.030533900018781424,
+      "count": 16
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002855899976566434,
+      "join_seconds": 0.0048964000307023525,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00470699998550117,
+      "join_seconds": 0.0015347999869845808,
+      "count": 1
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002526499971281737,
+      "join_seconds": 0.005543600011151284,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.006067999987863004,
+      "join_seconds": 0.023289000033400953,
+      "count": 17
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0011932000052183867,
+      "join_seconds": 0.005125899973791093,
+      "count": 23
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.002568800002336502,
+      "join_seconds": 0.006109799956902862,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0021317999926395714,
+      "join_seconds": 0.0006207000114955008,
+      "count": 6
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.010022800008300692,
+      "join_seconds": 0.036309200047980994,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0013051999849267304,
+      "join_seconds": 0.0003120000474154949,
+      "count": 23
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0009047000203281641,
+      "join_seconds": 0.0003665999975055456,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0014871999737806618,
+      "join_seconds": 0.0009876000112853944,
+      "count": 4
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.05044419999467209,
+      "join_seconds": 0.011192899954039603,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.002311800024472177,
+      "join_seconds": 0.0007283999584615231,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0008784999954514205,
+      "join_seconds": 0.00032519997330382466,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0017794999876059592,
+      "join_seconds": 0.0008220999734476209,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00271430000429973,
+      "join_seconds": 0.0036453999928198755,
+      "count": 11
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.02337829995667562,
+      "join_seconds": 0.002526500029489398,
+      "count": 10
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0029832999571226537,
+      "join_seconds": 0.0013171000173315406,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0016715999809093773,
+      "join_seconds": 0.0016653999919071794,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0003229000139981508,
+      "join_seconds": 0.000284800014924258,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002303500019479543,
+      "join_seconds": 0.005904499965254217,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0023293999838642776,
+      "join_seconds": 0.00421809998806566,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0007428000099025667,
+      "join_seconds": 0.0006105999927967787,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001292700006160885,
+      "join_seconds": 0.0027898999978788197,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0009581000194884837,
+      "join_seconds": 0.00033169996459037066,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.002354099997319281,
+      "join_seconds": 0.005954299995210022,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0073998000007122755,
+      "join_seconds": 0.005980200017802417,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.002444799989461899,
+      "join_seconds": 0.00101350003387779,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000977399991825223,
+      "join_seconds": 0.000374099996406585,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0003964999923482537,
+      "join_seconds": 0.00030690000858157873,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009858999983407557,
+      "join_seconds": 0.0009610999841243029,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005381000228226185,
+      "join_seconds": 0.00042070000199601054,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009432000224478543,
+      "join_seconds": 0.0009890999644994736,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00046640000073239207,
+      "join_seconds": 0.0002568999771028757,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0016973000019788742,
+      "join_seconds": 0.0007135000196285546,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0016904999502003193,
+      "join_seconds": 0.00211719999788329,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.012134899967350066,
+      "join_seconds": 0.0071919000474736094,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0019989999709650874,
+      "join_seconds": 0.0015668999985791743,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0013722000294364989,
+      "join_seconds": 0.00041069998405873775,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001971399993635714,
+      "join_seconds": 0.002169199986383319,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0027750000008381903,
+      "join_seconds": 0.004031800024677068,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.010524900048039854,
+      "join_seconds": 0.005467099952511489,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001623300020582974,
+      "join_seconds": 0.0007028000545687973,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0014001000090502203,
+      "join_seconds": 0.0009453000384382904,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00045470002805814147,
+      "join_seconds": 0.00038350000977516174,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0036165000055916607,
+      "join_seconds": 0.0011806999682448804,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0013384000048972666,
+      "join_seconds": 0.0009584000217728317,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006856999825686216,
+      "join_seconds": 0.0005154999671503901,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006636000471189618,
+      "join_seconds": 0.00030129996594041586,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0009716000058688223,
+      "join_seconds": 0.002233400009572506,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00499760004458949,
+      "join_seconds": 0.010698099969886243,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.030029800022020936,
+      "join_seconds": 0.008704199979547411,
+      "count": 25
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0013572999741882086,
+      "join_seconds": 0.0008736000163480639,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0013492000289261341,
+      "join_seconds": 0.00032219995046034455,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001450599986128509,
+      "join_seconds": 0.00301799998851493,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0013654000358656049,
+      "join_seconds": 0.0008271000115200877,
+      "count": 1
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0054438000079244375,
+      "join_seconds": 0.001369300007354468,
+      "count": 6
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0017968000029213727,
+      "join_seconds": 0.0020342000061646104,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0013657000381499529,
+      "join_seconds": 0.00099280005088076,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.000624299980700016,
+      "join_seconds": 0.00035040004877373576,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0018101000459864736,
+      "join_seconds": 0.004291699966415763,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0026710000238381326,
+      "join_seconds": 0.003427900024689734,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.003665100026410073,
+      "join_seconds": 0.011585099971853197,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00034989998675882816,
+      "join_seconds": 0.00028410000959411263,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0005041999975219369,
+      "join_seconds": 0.0003399999695830047,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.003829799999948591,
+      "join_seconds": 0.005510699993465096,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.007515000004786998,
+      "join_seconds": 0.00418410002021119,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001088600023649633,
+      "join_seconds": 0.000540899985935539,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0003360999980941415,
+      "join_seconds": 0.00030690000858157873,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0011267999652773142,
+      "join_seconds": 0.0003340000403113663,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0015755000058561563,
+      "join_seconds": 0.001894799992442131,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.003717100014910102,
+      "join_seconds": 0.0048414000193588436,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0015857000253163278,
+      "join_seconds": 0.007866800006013364,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009532999829389155,
+      "join_seconds": 0.00032049999572336674,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006531999679282308,
+      "join_seconds": 0.00030239997431635857,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0029781999764963984,
+      "join_seconds": 0.008875600004103035,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.031607899989467114,
+      "join_seconds": 0.00807169999461621,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0010062999790534377,
+      "join_seconds": 0.0005975000094622374,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007565999985672534,
+      "join_seconds": 0.00032130000181496143,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001042200019583106,
+      "join_seconds": 0.0003665999975055456,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.011082799988798797,
+      "join_seconds": 0.0028008000226691365,
+      "count": 9
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.042494599998462945,
+      "join_seconds": 0.006869200034998357,
+      "count": 21
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001261600002180785,
+      "join_seconds": 0.0005035999929532409,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.00033459998667240143,
+      "join_seconds": 0.0003003000165335834,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006715999916195869,
+      "join_seconds": 0.00029880000511184335,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0038861000211909413,
+      "join_seconds": 0.008766799990553409,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.01709029998164624,
+      "join_seconds": 0.006887700001243502,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006737999501638114,
+      "join_seconds": 0.0005091000348329544,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0003551999689079821,
+      "join_seconds": 0.0002690000110305846,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.002159799973014742,
+      "join_seconds": 0.005695500003639609,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0024584000348113477,
+      "join_seconds": 0.005547199980355799,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.06056079996051267,
+      "join_seconds": 0.007566699991002679,
+      "count": 24
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.002419800031930208,
+      "join_seconds": 0.0015718999784439802,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.002307299990206957,
+      "join_seconds": 0.004779300012160093,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0003648999845609069,
+      "join_seconds": 0.0002711999695748091,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0014439000515267253,
+      "join_seconds": 0.0004972999449819326,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0021086999913677573,
+      "join_seconds": 0.003915200009942055,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0008342000073753297,
+      "join_seconds": 0.0007220000261440873,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.000590600015129894,
+      "join_seconds": 0.00029850000282749534,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001013199973385781,
+      "join_seconds": 0.00031780003337189555,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.003241600003093481,
+      "join_seconds": 0.002047099987976253,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.03725519997533411,
+      "join_seconds": 0.008955200028140098,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0018460999708622694,
+      "join_seconds": 0.0006473999819718301,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0009410000056959689,
+      "join_seconds": 0.0003203999949619174,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0005851999740116298,
+      "join_seconds": 0.0003019000287167728,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015770000172778964,
+      "join_seconds": 0.0008974999655038118,
+      "count": 2
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.039666199998464435,
+      "join_seconds": 0.006194099958520383,
+      "count": 26
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0010285000316798687,
+      "join_seconds": 0.0006288999575190246,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006924999761395156,
+      "join_seconds": 0.0003104000352323055,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0003837000112980604,
+      "join_seconds": 0.00035310001112520695,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0020219000289216638,
+      "join_seconds": 0.0053325999761000276,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.009009299974422902,
+      "join_seconds": 0.006792000029236078,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001139800006058067,
+      "join_seconds": 0.0006862999871373177,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0003567999810911715,
+      "join_seconds": 0.0002633000258356333,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0007295999675989151,
+      "join_seconds": 0.00033379998058080673,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00392180000199005,
+      "join_seconds": 0.004238299967255443,
+      "count": 14
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.04588560003321618,
+      "join_seconds": 0.007196500024292618,
+      "count": 22
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0014485999708995223,
+      "join_seconds": 0.0006215000175870955,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00043860002188012004,
+      "join_seconds": 0.00029909994918853045,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.001361300004646182,
+      "join_seconds": 0.0007348000071942806,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0028095999732613564,
+      "join_seconds": 0.0023398000048473477,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.002201999945100397,
+      "join_seconds": 0.0013360000448301435,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0019111000001430511,
+      "join_seconds": 0.0010242999996989965,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012023000163026154,
+      "join_seconds": 0.00044469995191320777,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.000659500015899539,
+      "join_seconds": 0.00031510001281276345,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0010779000003822148,
+      "join_seconds": 0.0007667000172659755,
+      "count": 2
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.04397850000532344,
+      "join_seconds": 0.008662599953822792,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012814000365324318,
+      "join_seconds": 0.0005326999817043543,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007089999853633344,
+      "join_seconds": 0.0003176999744027853,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0005945999873802066,
+      "join_seconds": 0.0002964999875985086,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004272099991794676,
+      "join_seconds": 0.006746100028976798,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.013313399977050722,
+      "join_seconds": 0.007985000032931566,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0012776999501511455,
+      "join_seconds": 0.0005037000519223511,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0004151000175625086,
+      "join_seconds": 0.00024909997591748834,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006842000293545425,
+      "join_seconds": 0.0003771999618038535,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0012388000031933188,
+      "join_seconds": 0.0006633999873884022,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0020084999850951135,
+      "join_seconds": 0.00134680001065135,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007221999694593251,
+      "join_seconds": 0.0006082000327296555,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0007489999989047647,
+      "join_seconds": 0.00041879998752847314,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.000658900011330843,
+      "join_seconds": 0.00030720001086592674,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0017006999696604908,
+      "join_seconds": 0.0009485000045970082,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0047623999998904765,
+      "join_seconds": 0.0027463999576866627,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0008351000142283738,
+      "join_seconds": 0.00063109997427091,
+      "count": 32
+    },
+    {
+      "country": "india",
+      "old_seconds": 0.0006667000125162303,
+      "join_seconds": 0.0003687999560497701,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0005794999888166785,
+      "join_seconds": 0.0009867000044323504,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.005841200007125735,
+      "join_seconds": 0.008827099984046072,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.011419399990700185,
+      "join_seconds": 0.007461500004865229,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015577999874949455,
+      "join_seconds": 0.000937800039537251,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000804100011009723,
+      "join_seconds": 0.00031289999606087804,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0009696999914012849,
+      "join_seconds": 0.0007263000006787479,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0017958999960683286,
+      "join_seconds": 0.0037844000034965575,
+      "count": 11
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.03346100001363084,
+      "join_seconds": 0.0023820000351406634,
+      "count": 9
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0008029000018723309,
+      "join_seconds": 0.0005336999893188477,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001542300044093281,
+      "join_seconds": 0.00041989999590441585,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0012270999723114073,
+      "join_seconds": 0.00036609999369829893,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.003061199968215078,
+      "join_seconds": 0.00384780002059415,
+      "count": 10
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004298300016671419,
+      "join_seconds": 0.002207099983934313,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.003933799976948649,
+      "join_seconds": 0.0013877999735996127,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015859000268392265,
+      "join_seconds": 0.0006464999751187861,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0007991999736987054,
+      "join_seconds": 0.0003497999859973788,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0057045999565161765,
+      "join_seconds": 0.00922449998324737,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.013395399961154908,
+      "join_seconds": 0.00744499999564141,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.002018099999986589,
+      "join_seconds": 0.0005491000483743846,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001050200022291392,
+      "join_seconds": 0.0002790999715216458,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0012574999709613621,
+      "join_seconds": 0.00043539999751374125,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0021487000049091876,
+      "join_seconds": 0.0009585999650880694,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.018205099971964955,
+      "join_seconds": 0.009373800014145672,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004815099993720651,
+      "join_seconds": 0.0015839000116102397,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000825700000859797,
+      "join_seconds": 0.00030180002795532346,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0007819000165909529,
+      "join_seconds": 0.0003279999946244061,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0016093000303953886,
+      "join_seconds": 0.002325100009329617,
+      "count": 6
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.03129890002310276,
+      "join_seconds": 0.003602100012358278,
+      "count": 17
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004125500039663166,
+      "join_seconds": 0.001995900005567819,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0008630999946035445,
+      "join_seconds": 0.0003022000310011208,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.000694099988322705,
+      "join_seconds": 0.00032460002694278955,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0007663000142201781,
+      "join_seconds": 0.002178700000513345,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.020009400031995028,
+      "join_seconds": 0.006884799979161471,
+      "count": 24
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.000977699994109571,
+      "join_seconds": 0.0007132000173442066,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.00078959995880723,
+      "join_seconds": 0.0003108000382781029,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001888300001155585,
+      "join_seconds": 0.0005863000405952334,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.007904500002041459,
+      "join_seconds": 0.005740799999330193,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015363999991677701,
+      "join_seconds": 0.0005466999718919396,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000596199999563396,
+      "join_seconds": 0.0002731999848037958,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0012992999982088804,
+      "join_seconds": 0.006195100024342537,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0012706000125035644,
+      "join_seconds": 0.0011733000283129513,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.003055499983020127,
+      "join_seconds": 0.0004466999671421945,
+      "count": 2
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002397800039034337,
+      "join_seconds": 0.0032082999823614955,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002720499993301928,
+      "join_seconds": 0.017734199995175004,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0008412000024691224,
+      "join_seconds": 0.00029749999521300197,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.003397800028324127,
+      "join_seconds": 0.0056430999538861215,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004187399987131357,
+      "join_seconds": 0.004711800022050738,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0010556999477557838,
+      "join_seconds": 0.0008089000475592911,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0008197000133804977,
+      "join_seconds": 0.00029969995375722647,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.000921799975913018,
+      "join_seconds": 0.00033410004107281566,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001117300009354949,
+      "join_seconds": 0.0014244999620132148,
+      "count": 6
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.015146800025831908,
+      "join_seconds": 0.0017639999859966338,
+      "count": 7
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0010217999806627631,
+      "join_seconds": 0.0005098999827168882,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0004718999844044447,
+      "join_seconds": 0.00043269997695460916,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006325999856926501,
+      "join_seconds": 0.0003352999920025468,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001223200000822544,
+      "join_seconds": 0.004376999975647777,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.004343000007793307,
+      "join_seconds": 0.001184399996418506,
+      "count": 3
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0008184000034816563,
+      "join_seconds": 0.0006295000202953815,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00033219996839761734,
+      "join_seconds": 0.00024010002380236983,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006551000406034291,
+      "join_seconds": 0.00034740002593025565,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0030709999846294522,
+      "join_seconds": 0.0070674000307917595,
+      "count": 27
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.016223200014792383,
+      "join_seconds": 0.011897100019268692,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015948000364005566,
+      "join_seconds": 0.000824499991722405,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0011378999915905297,
+      "join_seconds": 0.00034339999547228217,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0007334999972954392,
+      "join_seconds": 0.00039439997635781765,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0013152000028640032,
+      "join_seconds": 0.006564799987245351,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.005349099985323846,
+      "join_seconds": 0.0009437999688088894,
+      "count": 4
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.003150800010189414,
+      "join_seconds": 0.0031117999460548162,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006915000267326832,
+      "join_seconds": 0.0003034999826923013,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001478099962696433,
+      "join_seconds": 0.0015743999974802136,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0008564000017940998,
+      "join_seconds": 0.0004490999854169786,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.012840099981985986,
+      "join_seconds": 0.0017205000040121377,
+      "count": 3
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.016859899973496795,
+      "join_seconds": 0.11722569999983534,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0013238000101409853,
+      "join_seconds": 0.0004045999958179891,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.001206899993121624,
+      "join_seconds": 0.002102099999319762,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0024080000002868474,
+      "join_seconds": 0.006076799996662885,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.025320300017483532,
+      "join_seconds": 0.006599699961952865,
+      "count": 24
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0015943999751470983,
+      "join_seconds": 0.0008105000015348196,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0012497000279836357,
+      "join_seconds": 0.0009307999862357974,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005923000280745327,
+      "join_seconds": 0.00032929994631558657,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0024264000239782035,
+      "join_seconds": 0.004248799988999963,
+      "count": 18
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.008779200026765466,
+      "join_seconds": 0.0023575000232085586,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0036567000206559896,
+      "join_seconds": 0.004022500012069941,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.000401599972974509,
+      "join_seconds": 0.00029360002372413874,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0003809000481851399,
+      "join_seconds": 0.00027929997304454446,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.004554599989205599,
+      "join_seconds": 0.006538700021337718,
+      "count": 26
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.04695240000728518,
+      "join_seconds": 0.0070108999498188496,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0006813999498263001,
+      "join_seconds": 0.000501600035931915,
+      "count": 32
+    },
+    {
+      "country": "us",
+      "old_seconds": 0.0003651999868452549,
+      "join_seconds": 0.0002563000307418406,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009673999738879502,
+      "join_seconds": 0.0017107000458054245,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0010446999804116786,
+      "join_seconds": 0.003666799981147051,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.010353699966799468,
+      "join_seconds": 0.0011777000036090612,
+      "count": 3
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0012506999773904681,
+      "join_seconds": 0.0007277000113390386,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0010042000212706625,
+      "join_seconds": 0.0009833999793045223,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006656000041402876,
+      "join_seconds": 0.000381199992261827,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0010456000454723835,
+      "join_seconds": 0.004835599975194782,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0060063000419177115,
+      "join_seconds": 0.0037884999765083194,
+      "count": 4
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0018410999909974635,
+      "join_seconds": 0.001617699977941811,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005189999938011169,
+      "join_seconds": 0.0003361999988555908,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005545999738387764,
+      "join_seconds": 0.00032780005130916834,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0016264999867416918,
+      "join_seconds": 0.0020874000038020313,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006464999751187861,
+      "join_seconds": 0.0004501999937929213,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0008374000317417085,
+      "join_seconds": 0.0004637999809347093,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0021320999949239194,
+      "join_seconds": 0.011912499961908907,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001271700020879507,
+      "join_seconds": 0.0006951999966986477,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002806900010909885,
+      "join_seconds": 0.0009057999704964459,
+      "count": 6
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001018500013742596,
+      "join_seconds": 0.001250100031029433,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0014063999988138676,
+      "join_seconds": 0.004461899981833994,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005870000459253788,
+      "join_seconds": 0.00032429996645078063,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0014304999494925141,
+      "join_seconds": 0.005148800031747669,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.005081000039353967,
+      "join_seconds": 0.0020307000377215445,
+      "count": 6
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001173800032120198,
+      "join_seconds": 0.0010768999927677214,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005805999971926212,
+      "join_seconds": 0.0003323000273667276,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006447999621741474,
+      "join_seconds": 0.0003132999991066754,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0017636999837122858,
+      "join_seconds": 0.003959099994972348,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.007463200017809868,
+      "join_seconds": 0.00649529998190701,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002389599976595491,
+      "join_seconds": 0.0012665000394918025,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005697000306099653,
+      "join_seconds": 0.00027979997685179114,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006105999927967787,
+      "join_seconds": 0.0003000999568030238,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0013089000131003559,
+      "join_seconds": 0.006232000014279038,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0038395000156015158,
+      "join_seconds": 0.001844199956394732,
+      "count": 6
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0007371000247076154,
+      "join_seconds": 0.0006126000080257654,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006363000138662755,
+      "join_seconds": 0.00035200000274926424,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006120000034570694,
+      "join_seconds": 0.0003332000342197716,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0007640999974682927,
+      "join_seconds": 0.0004488000413402915,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.005839599994942546,
+      "join_seconds": 0.00604639999801293,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001289700041525066,
+      "join_seconds": 0.0017593999509699643,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.002392199996393174,
+      "join_seconds": 0.01609160000225529,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0011274000280536711,
+      "join_seconds": 0.0024434999795630574,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0009873999515548348,
+      "join_seconds": 0.0004860000335611403,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.009076100017409772,
+      "join_seconds": 0.0026925999554805458,
+      "count": 5
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005253999843262136,
+      "join_seconds": 0.00047560001257807016,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0015826000017113984,
+      "join_seconds": 0.003582000033929944,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006105999927967787,
+      "join_seconds": 0.000298700004350394,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.006555300031322986,
+      "join_seconds": 0.011950799962505698,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0029027999844402075,
+      "join_seconds": 0.003697599982842803,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0010700999991968274,
+      "join_seconds": 0.0004959000507369637,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00086240004748106,
+      "join_seconds": 0.0003090000245720148,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00033489998895674944,
+      "join_seconds": 0.0002774999593384564,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0016542999655939639,
+      "join_seconds": 0.00538709998363629,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.013968400016892701,
+      "join_seconds": 0.004532499995548278,
+      "count": 16
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006376999663189054,
+      "join_seconds": 0.0006390000344254076,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0002646999782882631,
+      "join_seconds": 0.0002639000304043293,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00035500002559274435,
+      "join_seconds": 0.0002883000415749848,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006612000288441777,
+      "join_seconds": 0.00041879998752847314,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.006186699960380793,
+      "join_seconds": 0.007316300005186349,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0011539999977685511,
+      "join_seconds": 0.000583800021559,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0003850999637506902,
+      "join_seconds": 0.00039060000563040376,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005469000316224992,
+      "join_seconds": 0.0002905000001192093,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001579199975822121,
+      "join_seconds": 0.003410100005567074,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0042545999749563634,
+      "join_seconds": 0.0036046999739483,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001429299998562783,
+      "join_seconds": 0.0005514000076800585,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0003591999993659556,
+      "join_seconds": 0.0002646999782882631,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006459999713115394,
+      "join_seconds": 0.0003141000051982701,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005965999444015324,
+      "join_seconds": 0.0004276999970898032,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.004303800000343472,
+      "join_seconds": 0.003907500009518117,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.00044380000326782465,
+      "join_seconds": 0.00033080001594498754,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.000327700050547719,
+      "join_seconds": 0.00036480004200711846,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0003630999708548188,
+      "join_seconds": 0.0002785000251606107,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.016658800013829023,
+      "join_seconds": 0.0026452000020071864,
+      "count": 6
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0005218000151216984,
+      "join_seconds": 0.0004285000031813979,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0010990999871864915,
+      "join_seconds": 0.003618400020059198,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0013725000317208469,
+      "join_seconds": 0.010565200005657971,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0013928000116720796,
+      "join_seconds": 0.0008166999905370176,
+      "count": 3
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0007025999948382378,
+      "join_seconds": 0.0005363000091165304,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.001449099974706769,
+      "join_seconds": 0.0017795999883674085,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006572000565938652,
+      "join_seconds": 0.00030860002152621746,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0015740999951958656,
+      "join_seconds": 0.001380500034429133,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.010482699959538877,
+      "join_seconds": 0.007725400035269558,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0011805000249296427,
+      "join_seconds": 0.0005998999695293605,
+      "count": 32
+    },
+    {
+      "country": "france",
+      "old_seconds": 0.0006612000288441777,
+      "join_seconds": 0.0003231999580748379,
+      "count": 32
+    }
+  ]
+}

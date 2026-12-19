@@ -1,0 +1,202 @@
+{
+  "country": "india",
+  "anchors": 24,
+  "total_seconds": 4.459782399935648,
+  "mean_seconds": 0.18582426666398533,
+  "components": {
+    "lookup": {
+      "seconds": 0.08437389956088737,
+      "calls": 142
+    },
+    "df": {
+      "seconds": 0.9179459984297864,
+      "calls": 5635
+    },
+    "query": {
+      "seconds": 0.9803694998263381,
+      "calls": 119
+    },
+    "prefetch": {
+      "seconds": 1.4386402002419345,
+      "calls": 48
+    },
+    "get": {
+      "seconds": 0.02224099379964173,
+      "calls": 10587
+    },
+    "cheap": {
+      "seconds": 0.11340940080117434,
+      "calls": 4537
+    }
+  },
+  "records": [
+    {
+      "id": "S1-689823050",
+      "candidates": 64,
+      "retrieval_seconds": 0.1859748000279069,
+      "features_seconds": 0.16841030004434288,
+      "total_seconds": 0.35547290003160015
+    },
+    {
+      "id": "S1-481669221",
+      "candidates": 64,
+      "retrieval_seconds": 0.15098360000411049,
+      "features_seconds": 0.11803369998233393,
+      "total_seconds": 0.26920300000347197
+    },
+    {
+      "id": "S1-280204013",
+      "candidates": 64,
+      "retrieval_seconds": 0.17737920000217855,
+      "features_seconds": 0.06996749999234453,
+      "total_seconds": 0.2475434999796562
+    },
+    {
+      "id": "S1-742053041",
+      "candidates": 64,
+      "retrieval_seconds": 0.11199450003914535,
+      "features_seconds": 0.08023169997613877,
+      "total_seconds": 0.19244269997579977
+    },
+    {
+      "id": "S1-479574617",
+      "candidates": 64,
+      "retrieval_seconds": 0.11145199998281896,
+      "features_seconds": 0.08651150000514463,
+      "total_seconds": 0.19815740000922233
+    },
+    {
+      "id": "S1-680637447",
+      "candidates": 64,
+      "retrieval_seconds": 0.11197999998694286,
+      "features_seconds": 0.07859379996079952,
+      "total_seconds": 0.19079239998245612
+    },
+    {
+      "id": "S1-870190130",
+      "candidates": 64,
+      "retrieval_seconds": 0.09105649997945875,
+      "features_seconds": 0.07063909998396412,
+      "total_seconds": 0.16185969999060035
+    },
+    {
+      "id": "S1-365170694",
+      "candidates": 64,
+      "retrieval_seconds": 0.08570189995225519,
+      "features_seconds": 0.07426480000140145,
+      "total_seconds": 0.16019550000783056
+    },
+    {
+      "id": "S1-378191895",
+      "candidates": 64,
+      "retrieval_seconds": 0.13886030000867322,
+      "features_seconds": 0.04837410000618547,
+      "total_seconds": 0.18744829995557666
+    },
+    {
+      "id": "S1-750279127",
+      "candidates": 64,
+      "retrieval_seconds": 0.11919569998281077,
+      "features_seconds": 0.07084709999617189,
+      "total_seconds": 0.19021959998644888
+    },
+    {
+      "id": "S1-209281220",
+      "candidates": 64,
+      "retrieval_seconds": 0.14068329997826368,
+      "features_seconds": 0.08646760002011433,
+      "total_seconds": 0.22747000004164875
+    },
+    {
+      "id": "S1-550154910",
+      "candidates": 64,
+      "retrieval_seconds": 0.12330430001020432,
+      "features_seconds": 0.0615700000198558,
+      "total_seconds": 0.18508660001680255
+    },
+    {
+      "id": "S1-897975128",
+      "candidates": 64,
+      "retrieval_seconds": 0.07571600005030632,
+      "features_seconds": 0.06465790001675487,
+      "total_seconds": 0.1405743000213988
+    },
+    {
+      "id": "S1-704604312",
+      "candidates": 64,
+      "retrieval_seconds": 0.11554400000022724,
+      "features_seconds": 0.06043569999746978,
+      "total_seconds": 0.1762072999845259
+    },
+    {
+      "id": "S1-123475953",
+      "candidates": 64,
+      "retrieval_seconds": 0.0957415999728255,
+      "features_seconds": 0.0546388000366278,
+      "total_seconds": 0.1505724000162445
+    },
+    {
+      "id": "S1-444801830",
+      "candidates": 64,
+      "retrieval_seconds": 0.16166360001079738,
+      "features_seconds": 0.060781999956816435,
+      "total_seconds": 0.22263430000748485
+    },
+    {
+      "id": "S1-502376041",
+      "candidates": 64,
+      "retrieval_seconds": 0.05055669997818768,
+      "features_seconds": 0.07203540002228692,
+      "total_seconds": 0.12281949998578057
+    },
+    {
+      "id": "S1-594021398",
+      "candidates": 64,
+      "retrieval_seconds": 0.08721050003077835,
+      "features_seconds": 0.05935140000656247,
+      "total_seconds": 0.14676229999167845
+    },
+    {
+      "id": "S1-99245709",
+      "candidates": 64,
+      "retrieval_seconds": 0.06647369998972863,
+      "features_seconds": 0.051368099986575544,
+      "total_seconds": 0.11808200000086799
+    },
+    {
+      "id": "S1-339015166",
+      "candidates": 64,
+      "retrieval_seconds": 0.09696169995004311,
+      "features_seconds": 0.05750430002808571,
+      "total_seconds": 0.1546604000031948
+    },
+    {
+      "id": "S1-41643447",
+      "candidates": 64,
+      "retrieval_seconds": 0.08758900000248104,
+      "features_seconds": 0.06539570004679263,
+      "total_seconds": 0.15323209995403886
+    },
+    {
+      "id": "S1-244940399",
+      "candidates": 64,
+      "retrieval_seconds": 0.05995620001340285,
+      "features_seconds": 0.057644099986646324,
+      "total_seconds": 0.11777320003602654
+    },
+    {
+      "id": "S1-762904067",
+      "candidates": 64,
+      "retrieval_seconds": 0.10965250001754612,
+      "features_seconds": 0.053612299961969256,
+      "total_seconds": 0.16348699998343363
+    },
+    {
+      "id": "S1-874436225",
+      "candidates": 64,
+      "retrieval_seconds": 0.172892700007651,
+      "features_seconds": 0.053963699960149825,
+      "total_seconds": 0.22708599996985868
+    }
+  ]
+}

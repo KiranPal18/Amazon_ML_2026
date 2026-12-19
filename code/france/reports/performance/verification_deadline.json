@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "id": "S1-156285671",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 6.0737106000306085,
+      "after_seconds": 0.19521370000438765
+    },
+    {
+      "id": "S1-921369899",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.4561268000397831,
+      "after_seconds": 0.18246260000159964
+    },
+    {
+      "id": "S1-689823050",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 3.2381266000447795,
+      "after_seconds": 0.18897680001100525
+    },
+    {
+      "id": "S1-481669221",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.9389453000039794,
+      "after_seconds": 0.182176599977538
+    },
+    {
+      "id": "S1-714132312",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.8506120999809355,
+      "after_seconds": 0.18994350003777072
+    },
+    {
+      "id": "S1-106407869",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.9434862000052817,
+      "after_seconds": 0.13387259998125955
+    }
+  ],
+  "checkpoint": {
+    "checkpoint": "artifacts\\predictions\\france\\part-000227.done.json",
+    "new_seconds": 11.876176000048872,
+    "identical_files": {
+      "matching": true,
+      "candidate": true,
+      "scores": true
+    },
+    "old_seconds": 103.57875200000126
+  },
+  "existing_checkpoint_files_unchanged": true,
+  "verified_file_count": 912
+}

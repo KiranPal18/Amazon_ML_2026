@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "id": "S1-156285671",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 6.1760519000235945,
+      "after_seconds": 0.13047830003779382
+    },
+    {
+      "id": "S1-921369899",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 3.7020168000017293,
+      "after_seconds": 0.11277940002037212
+    },
+    {
+      "id": "S1-913506265",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.9540736000053585,
+      "after_seconds": 0.08370750001631677
+    },
+    {
+      "id": "S1-628750886",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 0.8903181999921799,
+      "after_seconds": 0.06449789996258914
+    },
+    {
+      "id": "S1-466641145",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 0.874488300003577,
+      "after_seconds": 0.0755695000407286
+    },
+    {
+      "id": "S1-385801270",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 2.0801945000421256,
+      "after_seconds": 0.08604640001431108
+    },
+    {
+      "id": "S1-717749279",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.026564200001303,
+      "after_seconds": 0.06254470004932955
+    },
+    {
+      "id": "S1-616465752",
+      "country": "france",
+      "candidates_and_features_identical": true,
+      "before_seconds": 0.9778178000124171,
+      "after_seconds": 0.08463910000864416
+    },
+    {
+      "id": "S1-689823050",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 3.535911099985242,
+      "after_seconds": 0.14198720001149923
+    },
+    {
+      "id": "S1-481669221",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.9240262000239454,
+      "after_seconds": 0.12312790000578389
+    },
+    {
+      "id": "S1-280204013",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 3.884291900030803,
+      "after_seconds": 0.13919169997097924
+    },
+    {
+      "id": "S1-742053041",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.7155188999604434,
+      "after_seconds": 0.11210660001961514
+    },
+    {
+      "id": "S1-479574617",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.8160356000298634,
+      "after_seconds": 0.10647820000303909
+    },
+    {
+      "id": "S1-680637447",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.8621047000051476,
+      "after_seconds": 0.09362589998636395
+    },
+    {
+      "id": "S1-870190130",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.9914415000239387,
+      "after_seconds": 0.08667119999881834
+    },
+    {
+      "id": "S1-365170694",
+      "country": "india",
+      "candidates_and_features_identical": true,
+      "before_seconds": 2.0950020999880508,
+      "after_seconds": 0.08762349997414276
+    },
+    {
+      "id": "S1-714132312",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.7605673000216484,
+      "after_seconds": 0.1269163999822922
+    },
+    {
+      "id": "S1-106407869",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.8253629000391811,
+      "after_seconds": 0.06359139998676255
+    },
+    {
+      "id": "S1-909865979",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.5846154000028037,
+      "after_seconds": 0.08656059997156262
+    },
+    {
+      "id": "S1-778640743",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.4244053000002168,
+      "after_seconds": 0.08346769999479875
+    },
+    {
+      "id": "S1-684974736",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.5309487999766134,
+      "after_seconds": 0.07355060003465042
+    },
+    {
+      "id": "S1-714038427",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.485397600044962,
+      "after_seconds": 0.08405109995510429
+    },
+    {
+      "id": "S1-426194890",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.6984701000037603,
+      "after_seconds": 0.04728670004988089
+    },
+    {
+      "id": "S1-122385784",
+      "country": "us",
+      "candidates_and_features_identical": true,
+      "before_seconds": 1.5345946000306867,
+      "after_seconds": 0.06971289997454733
+    }
+  ],
+  "checkpoint": {
+    "checkpoint": "artifacts\\predictions\\france\\part-000227.done.json",
+    "new_seconds": 10.089223599992692,
+    "identical_files": {
+      "matching": true,
+      "candidate": true,
+      "scores": true
+    },
+    "old_seconds": 103.57875200000126
+  },
+  "existing_checkpoint_files_unchanged": true,
+  "verified_file_count": 912
+}

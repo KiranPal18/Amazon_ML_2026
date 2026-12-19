@@ -1,0 +1,32 @@
+# Python / envs
+.venv/
+venv/
+__pycache__/
+*.pyc
+catboost_info/
+
+# Challenge data is not redistributable — download it from the challenge portal
+Data/
+dataset/
+*.zip
+*.rar
+*.pdf
+
+# Large generated outputs (predictions are ~1 GB)
+output/
+code/merge/inputs/
+code/merge/output/
+code/france/output/
+*.sqlite
+*.parquet
+*.prof
+
+# Generated artifacts: keep only the final trained models + reports
+/artifacts/*
+!/artifacts/entity_resolution_e5_base/
+/artifacts/entity_resolution_e5_base/*
+!/artifacts/entity_resolution_e5_base/pair_model.json
+!/artifacts/entity_resolution_e5_base/training_report.json
+code/france/artifacts/*
+!code/france/artifacts/aliases.json
+!code/france/artifacts/model/

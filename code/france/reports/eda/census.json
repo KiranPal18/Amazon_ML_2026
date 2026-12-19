@@ -1,0 +1,340 @@
+{
+  "train_source1": {
+    "empty_name": 0,
+    "empty_address": 0,
+    "non_ascii_name": 0,
+    "devanagari_name": 0,
+    "non_ascii_address": 554,
+    "rows": 2206821,
+    "countries": {
+      "US": 1323633,
+      "India": 883188
+    },
+    "first_10000_mean_name_length": 24.0298,
+    "first_10000_mean_address_length": 51.71,
+    "examples": []
+  },
+  "train_source2": {
+    "empty_name": 0,
+    "empty_address": 168967,
+    "non_ascii_name": 764608,
+    "devanagari_name": 269424,
+    "non_ascii_address": 478453,
+    "rows": 5034616,
+    "countries": {
+      "India": 2017799,
+      "US": 3016817
+    },
+    "first_10000_mean_name_length": 25.0254,
+    "first_10000_mean_address_length": 46.1156,
+    "examples": [
+      {
+        "entity_id": "S2-166376419",
+        "business_name": "राम मार्केटिंग प्राइवेट लिमिटेड",
+        "business_address": "KH NO. -570/13, NEW DELHI, WEST DELHI, Delhi",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-639257739",
+        "business_name": "आदित्य प्रॉपर्टीज एलएलपी",
+        "business_address": "G-3/571, GULMOHAR COLONY, BHOPAL, Madhya Pradesh",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-615967906",
+        "business_name": "सन कंस्ट्रक्शंस प्राइवेट लिमिटेड",
+        "business_address": "43 SUKH SAMRUDDHI, Maharashtra, PUNE REGION, PUNE, BUNGALOW NO. 5, S. NO. 5, VIDISHA SOCIETY, KARVE NAGAR",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-566688803",
+        "business_name": "रियल मॉडर्न फूड लिमिटेड",
+        "business_address": "SHP NO. G-4, PLOT NO. 19, SECTOR 42, NERUL, THANE, NAVI MUMBAI, Maharashtra",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-879667609",
+        "business_name": "குளோபல் பிசினஸ் பிரைவேட் லிமிடெட்",
+        "business_address": "#C-21 - S, AMBATTUR, CHENNAI, Tamil Nadu",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-783158461",
+        "business_name": "Animal Welfare Nétwork",
+        "business_address": "260 CADILLAC DR, SACRAMENTO, CA",
+        "country": "US"
+      },
+      {
+        "entity_id": "S2-978126813",
+        "business_name": "Private Ambernath Sólar Limited",
+        "business_address": "PLOT NO B-78/1, ADDITIONAL MIDC ANAND NAGAR, AMBERNATH EAST, THANE, महाराष्ट्र",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-348280942",
+        "business_name": "શક્તિ અર્બન પ્રોડક્ટ્સ પ્રાઇવેટ લિમિટેડ",
+        "business_address": "SHOP NO.F107 AND F106, FIRST FLOOR SOHAM RESICOM, VADODARA, KALALI, Gujarat",
+        "country": "India"
+      }
+    ]
+  },
+  "train_source3": {
+    "empty_name": 0,
+    "empty_address": 175916,
+    "non_ascii_name": 606737,
+    "devanagari_name": 158003,
+    "non_ascii_address": 476588,
+    "rows": 5285603,
+    "countries": {
+      "US": 3170056,
+      "India": 2115547
+    },
+    "first_10000_mean_name_length": 25.1909,
+    "first_10000_mean_address_length": 46.813,
+    "examples": [
+      {
+        "entity_id": "S3-22467283",
+        "business_name": "LLC Moncada Léarning Center",
+        "business_address": "5780 Fawn Ct, Fort Worth, Texas",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-16693061",
+        "business_name": "Béque",
+        "business_address": "189 Connmre Dr, Nashville, Tennessee",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-45067784",
+        "business_name": "அரிஹந்த் Foundation Private Limited",
+        "business_address": "Saranampatti Roadvellakinar Post Coimbatore, Tamilnadu, Coimbatore, TN",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-181819854",
+        "business_name": "Cardiology Heartland Cáre Associates #98825",
+        "business_address": "Tennessee, 607 Fourth St, Columbia",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-32805948",
+        "business_name": "സിൽവർ കൺസൾട്ടൻസി പ്രൈവറ്റ് ലിമിറ്റഡ്",
+        "business_address": "Ernakulam, KL, 18/479E/3 Peringattil Tower Kangarappady Kakkanad, Ernakulam",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-256812623",
+        "business_name": "ब्लू टेक्नोलॉजीज",
+        "business_address": "MH, East Garo Hills, 2, Swadhin Sadan, C-road, Churchgate, Mumbai City",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-726575561",
+        "business_name": "గుజరాత్ Logistics లిమిటెడ్",
+        "business_address": "H.no 4-0 Flat No. 103, Sai Bhavana Encl Kamala Nagar, Hyderabad, TG",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-975758507",
+        "business_name": "Secure Secure Cárolina",
+        "business_address": "3576 Astor Avenue, Columbus, Ohio",
+        "country": "US"
+      }
+    ]
+  },
+  "test_source1": {
+    "empty_name": 0,
+    "empty_address": 0,
+    "non_ascii_name": 40789,
+    "devanagari_name": 0,
+    "non_ascii_address": 73800,
+    "rows": 1732544,
+    "countries": {
+      "US": 663106,
+      "France": 259452,
+      "India": 809986
+    },
+    "first_10000_mean_name_length": 23.7607,
+    "first_10000_mean_address_length": 56.9877,
+    "examples": [
+      {
+        "entity_id": "S1-385801270",
+        "business_name": "Maison de Santé Generation",
+        "business_address": "30 Rue Louis Thénard, Saint-Nazaire, Pays de la Loire",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-295346696",
+        "business_name": "École primaire Sainte Pierre",
+        "business_address": "22 RUE Descartes, Hauts-de-France, Calais",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-527611593",
+        "business_name": "Établissements Demployeurs SARL",
+        "business_address": "234 Rue de la République, Dunkerque, Hauts-de-France",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-693956169",
+        "business_name": "École primaire de la Sainte",
+        "business_address": "841 Avenue de Dunkerque, Lille, Hauts-de-France",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-871112769",
+        "business_name": "École primaire du Hj",
+        "business_address": "36 Rue des Trois Rois, Nantes, Pays de la Loire",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-868105169",
+        "business_name": "Collège Saint Jean",
+        "business_address": "123 COUR2 de lYser, Bordeaux, Nouvelle-Aquitaine",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-269743554",
+        "business_name": "Lège-Cap-Ferret Club SASU",
+        "business_address": "23 bis Allee de la Franchise, Lège-Cap-Ferret, Nouvelle-Aquitaine",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-379378394",
+        "business_name": "Établissements Plaisanciers EURL",
+        "business_address": "Hauts-de-France, 55 Rue de Saint-omer, Tourcoing",
+        "country": "France"
+      }
+    ]
+  },
+  "test_source2": {
+    "empty_name": 0,
+    "empty_address": 129408,
+    "non_ascii_name": 928158,
+    "devanagari_name": 309103,
+    "non_ascii_address": 720665,
+    "rows": 4887273,
+    "countries": {
+      "India": 2312565,
+      "France": 703378,
+      "US": 1871330
+    },
+    "first_10000_mean_name_length": 25.6247,
+    "first_10000_mean_address_length": 50.4808,
+    "examples": [
+      {
+        "entity_id": "S2-158121477",
+        "business_name": "SCI Ptit Àmicale",
+        "business_address": "18 RUE JEN ZAY, Dunkerque, Nord",
+        "country": "France"
+      },
+      {
+        "entity_id": "S2-956479781",
+        "business_name": "కృష్ణా ఇంపెక్స్ లిమిటెడ్",
+        "business_address": "H.NO 27TH FLOOR, Telangana, HYDERABAD, SERI LINGAMPALLY, G SQUARE, NEAR WELLS FARGO, RAIDURGAM",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-875724478",
+        "business_name": "ૐ Foundation પ્રાઇવેટ લિમિટેડ",
+        "business_address": "#203, NARAYAN KRUPA SQUARE, B/H NATRAJ CINEMA, NR. SAKAR V, ASHRAM R, OAD, MEMNAGAR, Gujarat",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-537184954",
+        "business_name": "ਸਕਾਈ ਅਰਿਹੰਤ ਗਲੋਬਲ ਪ੍ਰਾ. ਲਿ.",
+        "business_address": "NO 3121, WARD NO. 9 NEEM WALA CHOWK, MOHALI, SAHIBZADA AJIT SINGH NAGAR, ਪੰਜਾਬ",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-262646344",
+        "business_name": "OZT ÀMICALE SAS",
+        "business_address": "24 R DESAIX, TOURCOING, Hauts-de-France",
+        "country": "France"
+      },
+      {
+        "entity_id": "S2-440948455",
+        "business_name": "Pártnérs Manpower Nagiya",
+        "business_address": "H.NO 111/475 BRAHMA NAGAR, KANPUR, Uttar Pradesh",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-878037834",
+        "business_name": "Association du Pàrenthese",
+        "business_address": "17 RUE YVES BODIGUEL, NANTES",
+        "country": "France"
+      },
+      {
+        "entity_id": "S2-933724724",
+        "business_name": "Production Thê Jeunes",
+        "business_address": "9 B CITÉ MOUNEYRA, BORDEAUX, Nouvelle-Aquitaine",
+        "country": "France"
+      }
+    ]
+  },
+  "test_source3": {
+    "empty_name": 0,
+    "empty_address": 136098,
+    "non_ascii_name": 737515,
+    "devanagari_name": 181068,
+    "non_ascii_address": 729222,
+    "rows": 5082316,
+    "countries": {
+      "India": 2405000,
+      "France": 731615,
+      "US": 1945701
+    },
+    "first_10000_mean_name_length": 25.6685,
+    "first_10000_mean_address_length": 48.7502,
+    "examples": [
+      {
+        "entity_id": "S3-462677478",
+        "business_name": "मॉडर्न फाइनेंस",
+        "business_address": "No 10 Enkay Square, 448A, Udyog Vihar Phase V, Gurugram, Gurgaon, HR",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-184785497",
+        "business_name": "ஈஸ்டர்ன் கன்சல்டன்சி பிரைவேட் லிமிடெட்",
+        "business_address": "1410 Sri Mahalakshmi Mandiar 59, Justice Rathinavel Pandian Road, Chennai, TN",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-560657213",
+        "business_name": "Sun पावर Provision",
+        "business_address": "143-Alig Flats Rajouri Garden, New Delhi, West Delhi, DL",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-92755938",
+        "business_name": "Engages Àrt Pharmacie SCI",
+        "business_address": "250 R De Lille, Roubaix, Hauts-de-France",
+        "country": "France"
+      },
+      {
+        "entity_id": "S3-712130770",
+        "business_name": "Europ & Frères Distribution S.A.",
+        "business_address": "(41) Rue Des Thuyas, Lège-cap-ferret, Gironde",
+        "country": "France"
+      },
+      {
+        "entity_id": "S3-877919199",
+        "business_name": "ಡಿಜಿಟಲ್ ಬಿಲ್ಡರ್ಸ್ ಪ್ರೈವೇಟ್ ಲಿಮಿಟೆಡ್",
+        "business_address": "120Th, 3Rd Flr, 1St Main Rd, Hbr 2Nd Stage Opp Inam Masjid, Shampura Main Road, Bangalore, Bengaluru, KA",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-305215419",
+        "business_name": "Fédération de Velo SAS",
+        "business_address": "11 Rue Deregnaucourt, Tourcoing, Hauts-de-France",
+        "country": "France"
+      },
+      {
+        "entity_id": "S3-416247723",
+        "business_name": "Gill and Búrke Aspac Inc",
+        "business_address": "1579. 220th Avenue, Delmar, Iowa",
+        "country": "US"
+      }
+    ]
+  }
+}

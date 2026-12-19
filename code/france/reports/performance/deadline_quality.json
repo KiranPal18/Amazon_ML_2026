@@ -1,0 +1,85 @@
+{
+  "policy": {
+    "keep_first": 16,
+    "minimum_cheap_score": 0.55
+  },
+  "pairs": 114068,
+  "pairs_skipped": 56734,
+  "groups": {
+    "all": {
+      "full": {
+        "macro_f05": 0.8920512504453955,
+        "macro_precision": 0.9413161745144987,
+        "macro_recall": 0.7982382282521947,
+        "singleton_accuracy": 0.94,
+        "nonsingleton_f05": 0.8892140463297383,
+        "anchors": 1790,
+        "singleton_count": 100,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "deadline": {
+        "macro_f05": 0.8920512504453955,
+        "macro_precision": 0.9413161745144987,
+        "macro_recall": 0.7982382282521947,
+        "singleton_accuracy": 0.94,
+        "nonsingleton_f05": 0.8892140463297383,
+        "anchors": 1790,
+        "singleton_count": 100,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "delta_macro_f05": 0.0
+    },
+    "india": {
+      "full": {
+        "macro_f05": 0.8510994076797875,
+        "macro_precision": 0.9121238366958766,
+        "macro_recall": 0.743536444535018,
+        "singleton_accuracy": 0.9428571428571428,
+        "nonsingleton_f05": 0.8462773044797763,
+        "anchors": 701,
+        "singleton_count": 35,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "deadline": {
+        "macro_f05": 0.8510994076797875,
+        "macro_precision": 0.9121238366958766,
+        "macro_recall": 0.743536444535018,
+        "singleton_accuracy": 0.9428571428571428,
+        "nonsingleton_f05": 0.8462773044797763,
+        "anchors": 701,
+        "singleton_count": 35,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "delta_macro_f05": 0.0
+    },
+    "us": {
+      "full": {
+        "macro_f05": 0.9184123540070951,
+        "macro_precision": 0.9601075691984784,
+        "macro_recall": 0.8334503039048493,
+        "singleton_accuracy": 0.9384615384615385,
+        "nonsingleton_f05": 0.9171397006969986,
+        "anchors": 1089,
+        "singleton_count": 65,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "deadline": {
+        "macro_f05": 0.9184123540070951,
+        "macro_precision": 0.9601075691984784,
+        "macro_recall": 0.8334503039048493,
+        "singleton_accuracy": 0.9384615384615385,
+        "nonsingleton_f05": 0.9171397006969986,
+        "anchors": 1089,
+        "singleton_count": 65,
+        "threshold": 0.67,
+        "gate": 0.77
+      },
+      "delta_macro_f05": 0.0
+    }
+  }
+}

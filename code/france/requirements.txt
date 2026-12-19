@@ -1,0 +1,7 @@
+numpy==2.2.6
+rapidfuzz==3.14.3
+anyascii==0.3.3
+catboost==1.2.8
+scikit-learn==1.7.2
+pandas==2.3.3
+pyarrow==21.0.0

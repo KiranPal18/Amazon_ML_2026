@@ -1,0 +1,790 @@
+[
+  {
+    "workers": 8,
+    "anchors": 3072,
+    "wall_seconds": 39.08812060003402,
+    "records_per_second": 78.59165272830555,
+    "min_available_gib": 0.237060546875,
+    "output_sha256": "f3505fcff8fbcb25cbb1c39768d68357962065c4ac97a43d73b680c8e2124816",
+    "parts": [
+      {
+        "part": 2,
+        "anchors": 128,
+        "pairs": 8150,
+        "matches": 343,
+        "seconds": 11.267447600024752,
+        "retrieval_seconds": 6.568988399812952,
+        "features_seconds": 4.174526000628248,
+        "scoring_seconds": 0.47867260000202805,
+        "file_sizes": {
+          "matching": 6079,
+          "candidate": 106653,
+          "scores": 12947
+        },
+        "country": "us"
+      },
+      {
+        "part": 5,
+        "anchors": 128,
+        "pairs": 8122,
+        "matches": 374,
+        "seconds": 11.278880800004117,
+        "retrieval_seconds": 6.729442900046706,
+        "features_seconds": 4.130685300042387,
+        "scoring_seconds": 0.3746986999758519,
+        "file_sizes": {
+          "matching": 6470,
+          "candidate": 106288,
+          "scores": 14129
+        },
+        "country": "us"
+      },
+      {
+        "part": 4,
+        "anchors": 128,
+        "pairs": 8111,
+        "matches": 333,
+        "seconds": 12.607331399980467,
+        "retrieval_seconds": 7.380094499792904,
+        "features_seconds": 4.807166999904439,
+        "scoring_seconds": 0.36771219997899607,
+        "file_sizes": {
+          "matching": 5955,
+          "candidate": 106256,
+          "scores": 12570
+        },
+        "country": "india"
+      },
+      {
+        "part": 0,
+        "anchors": 128,
+        "pairs": 8146,
+        "matches": 425,
+        "seconds": 12.836257599992678,
+        "retrieval_seconds": 8.780372299836017,
+        "features_seconds": 3.60933779948391,
+        "scoring_seconds": 0.39873540005646646,
+        "file_sizes": {
+          "matching": 7141,
+          "candidate": 106650,
+          "scores": 16049
+        },
+        "country": "france"
+      },
+      {
+        "part": 6,
+        "anchors": 128,
+        "pairs": 8186,
+        "matches": 439,
+        "seconds": 13.018434899975546,
+        "retrieval_seconds": 8.941706800658721,
+        "features_seconds": 3.5746126006706618,
+        "scoring_seconds": 0.45512109994888306,
+        "file_sizes": {
+          "matching": 7296,
+          "candidate": 107097,
+          "scores": 16568
+        },
+        "country": "france"
+      },
+      {
+        "part": 1,
+        "anchors": 128,
+        "pairs": 8119,
+        "matches": 337,
+        "seconds": 13.358799200039357,
+        "retrieval_seconds": 8.190572400169913,
+        "features_seconds": 4.8418381998781115,
+        "scoring_seconds": 0.27923870005179197,
+        "file_sizes": {
+          "matching": 6016,
+          "candidate": 106349,
+          "scores": 12726
+        },
+        "country": "india"
+      },
+      {
+        "part": 7,
+        "anchors": 128,
+        "pairs": 8190,
+        "matches": 321,
+        "seconds": 14.17407509998884,
+        "retrieval_seconds": 9.023576999956276,
+        "features_seconds": 4.771232700091787,
+        "scoring_seconds": 0.33427580003626645,
+        "file_sizes": {
+          "matching": 5810,
+          "candidate": 107192,
+          "scores": 12124
+        },
+        "country": "india"
+      },
+      {
+        "part": 3,
+        "anchors": 128,
+        "pairs": 8192,
+        "matches": 434,
+        "seconds": 16.43149629997788,
+        "retrieval_seconds": 12.569305699842516,
+        "features_seconds": 3.4846095998072997,
+        "scoring_seconds": 0.3287407999741845,
+        "file_sizes": {
+          "matching": 7253,
+          "candidate": 107186,
+          "scores": 16412
+        },
+        "country": "france"
+      },
+      {
+        "part": 8,
+        "anchors": 128,
+        "pairs": 8162,
+        "matches": 385,
+        "seconds": 8.987707699998282,
+        "retrieval_seconds": 5.27487039990956,
+        "features_seconds": 3.331505599897355,
+        "scoring_seconds": 0.3365110000013374,
+        "file_sizes": {
+          "matching": 6630,
+          "candidate": 106866,
+          "scores": 14544
+        },
+        "country": "us"
+      },
+      {
+        "part": 11,
+        "anchors": 128,
+        "pairs": 8170,
+        "matches": 338,
+        "seconds": 9.41720590001205,
+        "retrieval_seconds": 5.301129700150341,
+        "features_seconds": 3.6661198997753672,
+        "scoring_seconds": 0.40708959999028593,
+        "file_sizes": {
+          "matching": 6016,
+          "candidate": 106889,
+          "scores": 12788
+        },
+        "country": "us"
+      },
+      {
+        "part": 12,
+        "anchors": 128,
+        "pairs": 8166,
+        "matches": 428,
+        "seconds": 10.749211799993645,
+        "retrieval_seconds": 7.327241499966476,
+        "features_seconds": 2.910081200185232,
+        "scoring_seconds": 0.4674220999586396,
+        "file_sizes": {
+          "matching": 7181,
+          "candidate": 106916,
+          "scores": 16184
+        },
+        "country": "france"
+      },
+      {
+        "part": 9,
+        "anchors": 128,
+        "pairs": 8165,
+        "matches": 401,
+        "seconds": 12.536129900021479,
+        "retrieval_seconds": 8.823647300247103,
+        "features_seconds": 3.294442399579566,
+        "scoring_seconds": 0.36971859994810075,
+        "file_sizes": {
+          "matching": 6839,
+          "candidate": 106900,
+          "scores": 15151
+        },
+        "country": "france"
+      },
+      {
+        "part": 10,
+        "anchors": 128,
+        "pairs": 8190,
+        "matches": 332,
+        "seconds": 11.231587999965996,
+        "retrieval_seconds": 6.889713899930939,
+        "features_seconds": 3.881816300272476,
+        "scoring_seconds": 0.41186229995219037,
+        "file_sizes": {
+          "matching": 5942,
+          "candidate": 107213,
+          "scores": 12533
+        },
+        "country": "india"
+      },
+      {
+        "part": 14,
+        "anchors": 128,
+        "pairs": 8192,
+        "matches": 386,
+        "seconds": 9.802657099964563,
+        "retrieval_seconds": 5.799594999698456,
+        "features_seconds": 3.5620750999078155,
+        "scoring_seconds": 0.39646600000560284,
+        "file_sizes": {
+          "matching": 6650,
+          "candidate": 107293,
+          "scores": 14583
+        },
+        "country": "us"
+      },
+      {
+        "part": 13,
+        "anchors": 128,
+        "pairs": 8130,
+        "matches": 364,
+        "seconds": 10.886077100003604,
+        "retrieval_seconds": 6.579567500273697,
+        "features_seconds": 3.8286649000947364,
+        "scoring_seconds": 0.431790100003127,
+        "file_sizes": {
+          "matching": 6336,
+          "candidate": 106447,
+          "scores": 13723
+        },
+        "country": "india"
+      },
+      {
+        "part": 15,
+        "anchors": 128,
+        "pairs": 8187,
+        "matches": 407,
+        "seconds": 10.445183200004976,
+        "retrieval_seconds": 7.151772300014272,
+        "features_seconds": 2.9270438001840375,
+        "scoring_seconds": 0.32360289996722713,
+        "file_sizes": {
+          "matching": 6900,
+          "candidate": 107128,
+          "scores": 15353
+        },
+        "country": "france"
+      },
+      {
+        "part": 16,
+        "anchors": 128,
+        "pairs": 8160,
+        "matches": 346,
+        "seconds": 11.203668999951333,
+        "retrieval_seconds": 6.669828000070993,
+        "features_seconds": 4.008602199959569,
+        "scoring_seconds": 0.4716236999956891,
+        "file_sizes": {
+          "matching": 6130,
+          "candidate": 106836,
+          "scores": 13076
+        },
+        "country": "india"
+      },
+      {
+        "part": 17,
+        "anchors": 128,
+        "pairs": 8114,
+        "matches": 378,
+        "seconds": 9.354014799988363,
+        "retrieval_seconds": 5.710209999757353,
+        "features_seconds": 3.1239042003289796,
+        "scoring_seconds": 0.47486170002957806,
+        "file_sizes": {
+          "matching": 6527,
+          "candidate": 106210,
+          "scores": 14272
+        },
+        "country": "us"
+      },
+      {
+        "part": 20,
+        "anchors": 128,
+        "pairs": 8175,
+        "matches": 365,
+        "seconds": 9.135070000018459,
+        "retrieval_seconds": 5.47370030003367,
+        "features_seconds": 3.3328696998069063,
+        "scoring_seconds": 0.28407789999619126,
+        "file_sizes": {
+          "matching": 6360,
+          "candidate": 106997,
+          "scores": 13779
+        },
+        "country": "us"
+      },
+      {
+        "part": 18,
+        "anchors": 128,
+        "pairs": 8173,
+        "matches": 431,
+        "seconds": 9.732358899957035,
+        "retrieval_seconds": 6.812375899811741,
+        "features_seconds": 2.6046960001112893,
+        "scoring_seconds": 0.2742020000005141,
+        "file_sizes": {
+          "matching": 7218,
+          "candidate": 106987,
+          "scores": 16301
+        },
+        "country": "france"
+      },
+      {
+        "part": 21,
+        "anchors": 128,
+        "pairs": 8187,
+        "matches": 380,
+        "seconds": 9.70773140003439,
+        "retrieval_seconds": 6.371162500465289,
+        "features_seconds": 3.017284599947743,
+        "scoring_seconds": 0.28029839997179806,
+        "file_sizes": {
+          "matching": 6572,
+          "candidate": 107149,
+          "scores": 14380
+        },
+        "country": "france"
+      },
+      {
+        "part": 19,
+        "anchors": 128,
+        "pairs": 8148,
+        "matches": 323,
+        "seconds": 10.15511009999318,
+        "retrieval_seconds": 6.058598900039215,
+        "features_seconds": 3.7862839998560958,
+        "scoring_seconds": 0.26702469994779676,
+        "file_sizes": {
+          "matching": 5825,
+          "candidate": 106646,
+          "scores": 12196
+        },
+        "country": "india"
+      },
+      {
+        "part": 22,
+        "anchors": 128,
+        "pairs": 8192,
+        "matches": 336,
+        "seconds": 9.95192630001111,
+        "retrieval_seconds": 6.352130300132558,
+        "features_seconds": 3.2766496001859196,
+        "scoring_seconds": 0.28503999998793006,
+        "file_sizes": {
+          "matching": 6001,
+          "candidate": 107289,
+          "scores": 12700
+        },
+        "country": "india"
+      },
+      {
+        "part": 23,
+        "anchors": 128,
+        "pairs": 8135,
+        "matches": 369,
+        "seconds": 8.229239800013602,
+        "retrieval_seconds": 4.925388700095937,
+        "features_seconds": 3.030239100102335,
+        "scoring_seconds": 0.23655649996362627,
+        "file_sizes": {
+          "matching": 6425,
+          "candidate": 106494,
+          "scores": 13951
+        },
+        "country": "us"
+      }
+    ]
+  },
+  {
+    "workers": 12,
+    "anchors": 3072,
+    "wall_seconds": 36.34693739999784,
+    "records_per_second": 84.51881285602298,
+    "min_available_gib": 0.1051177978515625,
+    "output_sha256": "f3505fcff8fbcb25cbb1c39768d68357962065c4ac97a43d73b680c8e2124816",
+    "parts": [
+      {
+        "part": 8,
+        "anchors": 128,
+        "pairs": 8162,
+        "matches": 385,
+        "seconds": 11.655327199958265,
+        "retrieval_seconds": 6.4970437998417765,
+        "features_seconds": 4.566638600314036,
+        "scoring_seconds": 0.5314522999688052,
+        "file_sizes": {
+          "matching": 6630,
+          "candidate": 106866,
+          "scores": 14544
+        },
+        "country": "us"
+      },
+      {
+        "part": 11,
+        "anchors": 128,
+        "pairs": 8170,
+        "matches": 338,
+        "seconds": 12.13211449998198,
+        "retrieval_seconds": 7.124308700149413,
+        "features_seconds": 4.4549309005378745,
+        "scoring_seconds": 0.5029660000000149,
+        "file_sizes": {
+          "matching": 6016,
+          "candidate": 106889,
+          "scores": 12788
+        },
+        "country": "us"
+      },
+      {
+        "part": 2,
+        "anchors": 128,
+        "pairs": 8150,
+        "matches": 343,
+        "seconds": 12.337803899950814,
+        "retrieval_seconds": 7.383644299872685,
+        "features_seconds": 4.4422254001838155,
+        "scoring_seconds": 0.4592840999830514,
+        "file_sizes": {
+          "matching": 6079,
+          "candidate": 106653,
+          "scores": 12947
+        },
+        "country": "us"
+      },
+      {
+        "part": 5,
+        "anchors": 128,
+        "pairs": 8122,
+        "matches": 374,
+        "seconds": 12.633280400012154,
+        "retrieval_seconds": 7.878032900742255,
+        "features_seconds": 4.283028700388968,
+        "scoring_seconds": 0.4192728000343777,
+        "file_sizes": {
+          "matching": 6470,
+          "candidate": 106288,
+          "scores": 14129
+        },
+        "country": "us"
+      },
+      {
+        "part": 0,
+        "anchors": 128,
+        "pairs": 8146,
+        "matches": 425,
+        "seconds": 14.248040999984369,
+        "retrieval_seconds": 9.912586700113025,
+        "features_seconds": 3.8632835004245862,
+        "scoring_seconds": 0.4148981000180356,
+        "file_sizes": {
+          "matching": 7141,
+          "candidate": 106650,
+          "scores": 16049
+        },
+        "country": "france"
+      },
+      {
+        "part": 4,
+        "anchors": 128,
+        "pairs": 8111,
+        "matches": 333,
+        "seconds": 14.34617720003007,
+        "retrieval_seconds": 8.719375400047284,
+        "features_seconds": 5.1558602998266,
+        "scoring_seconds": 0.4160050000064075,
+        "file_sizes": {
+          "matching": 5955,
+          "candidate": 106256,
+          "scores": 12570
+        },
+        "country": "india"
+      },
+      {
+        "part": 6,
+        "anchors": 128,
+        "pairs": 8186,
+        "matches": 439,
+        "seconds": 14.577154800004791,
+        "retrieval_seconds": 10.238811899558641,
+        "features_seconds": 3.8564052003785037,
+        "scoring_seconds": 0.42414649995043874,
+        "file_sizes": {
+          "matching": 7296,
+          "candidate": 107097,
+          "scores": 16568
+        },
+        "country": "france"
+      },
+      {
+        "part": 10,
+        "anchors": 128,
+        "pairs": 8190,
+        "matches": 332,
+        "seconds": 15.045694799977355,
+        "retrieval_seconds": 8.927967200172134,
+        "features_seconds": 5.584020700131077,
+        "scoring_seconds": 0.4781267000362277,
+        "file_sizes": {
+          "matching": 5942,
+          "candidate": 107213,
+          "scores": 12533
+        },
+        "country": "india"
+      },
+      {
+        "part": 1,
+        "anchors": 128,
+        "pairs": 8119,
+        "matches": 337,
+        "seconds": 15.410665199975483,
+        "retrieval_seconds": 9.775067100301385,
+        "features_seconds": 5.16749850026099,
+        "scoring_seconds": 0.41903270001057535,
+        "file_sizes": {
+          "matching": 6016,
+          "candidate": 106349,
+          "scores": 12726
+        },
+        "country": "india"
+      },
+      {
+        "part": 7,
+        "anchors": 128,
+        "pairs": 8190,
+        "matches": 321,
+        "seconds": 16.443832899967674,
+        "retrieval_seconds": 10.678759600094054,
+        "features_seconds": 5.259519899846055,
+        "scoring_seconds": 0.45399010000983253,
+        "file_sizes": {
+          "matching": 5810,
+          "candidate": 107192,
+          "scores": 12124
+        },
+        "country": "india"
+      },
+      {
+        "part": 9,
+        "anchors": 128,
+        "pairs": 8165,
+        "matches": 401,
+        "seconds": 16.4654973000288,
+        "retrieval_seconds": 11.982267700019293,
+        "features_seconds": 3.963299000519328,
+        "scoring_seconds": 0.43412619997980073,
+        "file_sizes": {
+          "matching": 6839,
+          "candidate": 106900,
+          "scores": 15151
+        },
+        "country": "france"
+      },
+      {
+        "part": 3,
+        "anchors": 128,
+        "pairs": 8192,
+        "matches": 434,
+        "seconds": 19.655936900002416,
+        "retrieval_seconds": 15.16550700017251,
+        "features_seconds": 3.9448112998506986,
+        "scoring_seconds": 0.4545866000116803,
+        "file_sizes": {
+          "matching": 7253,
+          "candidate": 107186,
+          "scores": 16412
+        },
+        "country": "france"
+      },
+      {
+        "part": 14,
+        "anchors": 128,
+        "pairs": 8192,
+        "matches": 386,
+        "seconds": 11.623102899990045,
+        "retrieval_seconds": 7.176351500209421,
+        "features_seconds": 3.8634870999958366,
+        "scoring_seconds": 0.5344102999661118,
+        "file_sizes": {
+          "matching": 6650,
+          "candidate": 107293,
+          "scores": 14583
+        },
+        "country": "us"
+      },
+      {
+        "part": 12,
+        "anchors": 128,
+        "pairs": 8166,
+        "matches": 428,
+        "seconds": 14.283526999992318,
+        "retrieval_seconds": 9.645530800160486,
+        "features_seconds": 3.8507543999003246,
+        "scoring_seconds": 0.6926700999611057,
+        "file_sizes": {
+          "matching": 7181,
+          "candidate": 106916,
+          "scores": 16184
+        },
+        "country": "france"
+      },
+      {
+        "part": 13,
+        "anchors": 128,
+        "pairs": 8130,
+        "matches": 364,
+        "seconds": 14.030613400042057,
+        "retrieval_seconds": 8.308884199999738,
+        "features_seconds": 4.83371299947612,
+        "scoring_seconds": 0.8216218999586999,
+        "file_sizes": {
+          "matching": 6336,
+          "candidate": 106447,
+          "scores": 13723
+        },
+        "country": "india"
+      },
+      {
+        "part": 15,
+        "anchors": 128,
+        "pairs": 8187,
+        "matches": 407,
+        "seconds": 13.735663300030865,
+        "retrieval_seconds": 9.424486699979752,
+        "features_seconds": 3.727145200537052,
+        "scoring_seconds": 0.5329894000315107,
+        "file_sizes": {
+          "matching": 6900,
+          "candidate": 107128,
+          "scores": 15353
+        },
+        "country": "france"
+      },
+      {
+        "part": 17,
+        "anchors": 128,
+        "pairs": 8114,
+        "matches": 378,
+        "seconds": 12.177631099999417,
+        "retrieval_seconds": 7.573730599717237,
+        "features_seconds": 4.137656099919695,
+        "scoring_seconds": 0.41918749996693805,
+        "file_sizes": {
+          "matching": 6527,
+          "candidate": 106210,
+          "scores": 14272
+        },
+        "country": "us"
+      },
+      {
+        "part": 20,
+        "anchors": 128,
+        "pairs": 8175,
+        "matches": 365,
+        "seconds": 11.795393499953207,
+        "retrieval_seconds": 7.268116200109944,
+        "features_seconds": 4.036192400439177,
+        "scoring_seconds": 0.44173169997520745,
+        "file_sizes": {
+          "matching": 6360,
+          "candidate": 106997,
+          "scores": 13779
+        },
+        "country": "us"
+      },
+      {
+        "part": 18,
+        "anchors": 128,
+        "pairs": 8173,
+        "matches": 431,
+        "seconds": 13.204830100003164,
+        "retrieval_seconds": 9.282564800407272,
+        "features_seconds": 3.460639300639741,
+        "scoring_seconds": 0.4020575000322424,
+        "file_sizes": {
+          "matching": 7218,
+          "candidate": 106987,
+          "scores": 16301
+        },
+        "country": "france"
+      },
+      {
+        "part": 19,
+        "anchors": 128,
+        "pairs": 8148,
+        "matches": 323,
+        "seconds": 13.006618099985644,
+        "retrieval_seconds": 7.946829799795523,
+        "features_seconds": 4.554658699489664,
+        "scoring_seconds": 0.4501456000143662,
+        "file_sizes": {
+          "matching": 5825,
+          "candidate": 106646,
+          "scores": 12196
+        },
+        "country": "india"
+      },
+      {
+        "part": 16,
+        "anchors": 128,
+        "pairs": 8160,
+        "matches": 346,
+        "seconds": 14.034433700027876,
+        "retrieval_seconds": 8.588722300133668,
+        "features_seconds": 5.0240330002852716,
+        "scoring_seconds": 0.3709175999974832,
+        "file_sizes": {
+          "matching": 6130,
+          "candidate": 106836,
+          "scores": 13076
+        },
+        "country": "india"
+      },
+      {
+        "part": 21,
+        "anchors": 128,
+        "pairs": 8187,
+        "matches": 380,
+        "seconds": 12.490557399985846,
+        "retrieval_seconds": 8.445717799884733,
+        "features_seconds": 3.6842164998524822,
+        "scoring_seconds": 0.3160364999785088,
+        "file_sizes": {
+          "matching": 6572,
+          "candidate": 107149,
+          "scores": 14380
+        },
+        "country": "france"
+      },
+      {
+        "part": 22,
+        "anchors": 128,
+        "pairs": 8192,
+        "matches": 336,
+        "seconds": 13.43223100004252,
+        "retrieval_seconds": 8.199242000060622,
+        "features_seconds": 4.866379799845163,
+        "scoring_seconds": 0.32491209998261184,
+        "file_sizes": {
+          "matching": 6001,
+          "candidate": 107289,
+          "scores": 12700
+        },
+        "country": "india"
+      },
+      {
+        "part": 23,
+        "anchors": 128,
+        "pairs": 8135,
+        "matches": 369,
+        "seconds": 10.572656699980143,
+        "retrieval_seconds": 6.446493699972052,
+        "features_seconds": 3.8510363998939283,
+        "scoring_seconds": 0.23620850004954264,
+        "file_sizes": {
+          "matching": 6425,
+          "candidate": 106494,
+          "scores": 13951
+        },
+        "country": "us"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "comparisons": [],
+  "checkpoint": {
+    "checkpoint": "artifacts\\predictions\\france\\part-000227.done.json",
+    "new_seconds": 7.34779010002967,
+    "identical_files": {
+      "matching": true,
+      "candidate": true,
+      "scores": true
+    },
+    "old_seconds": 103.57875200000126
+  },
+  "existing_checkpoint_files_unchanged": true,
+  "verified_file_count": 912
+}

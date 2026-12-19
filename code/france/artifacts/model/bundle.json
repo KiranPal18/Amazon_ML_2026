@@ -1,0 +1,248 @@
+{
+  "selected": "full",
+  "models": [
+    "full_42.cbm",
+    "full_2026.cbm"
+  ],
+  "features": [
+    "name_exact",
+    "name_ratio",
+    "name_sort",
+    "name_set",
+    "name_length",
+    "core_exact",
+    "core_ratio",
+    "core_sort",
+    "core_set",
+    "core_length",
+    "addr_exact",
+    "addr_ratio",
+    "addr_sort",
+    "addr_set",
+    "addr_length",
+    "alias_name_exact",
+    "alias_name_ratio",
+    "alias_name_sort",
+    "alias_name_set",
+    "alias_name_length",
+    "alias_addr_exact",
+    "alias_addr_ratio",
+    "alias_addr_sort",
+    "alias_addr_set",
+    "alias_addr_length",
+    "compact_name_ratio",
+    "ocr_name_ratio",
+    "native_ratio",
+    "name_jaro",
+    "skeleton_ratio",
+    "acronym_equal",
+    "acronym_expansion",
+    "nt_jaccard",
+    "nt_cover_a",
+    "nt_cover_b",
+    "nt_idf_jaccard",
+    "nt_idf_a",
+    "nt_idf_b",
+    "nt_rare_shared",
+    "nt_count_a",
+    "nt_count_b",
+    "at_jaccard",
+    "at_cover_a",
+    "at_cover_b",
+    "at_idf_jaccard",
+    "at_idf_a",
+    "at_idf_b",
+    "at_rare_shared",
+    "at_count_a",
+    "at_count_b",
+    "number_both",
+    "number_same",
+    "number_shared",
+    "number_conflict",
+    "number_jaccard",
+    "longnum_both",
+    "longnum_same",
+    "longnum_shared",
+    "longnum_conflict",
+    "longnum_jaccard",
+    "shortnum_both",
+    "shortnum_same",
+    "shortnum_shared",
+    "shortnum_conflict",
+    "shortnum_jaccard",
+    "address_content_jaccard",
+    "address_content_ratio",
+    "addr_number_masked",
+    "same_country",
+    "target_source3",
+    "missing_name_a",
+    "missing_name_b",
+    "missing_addr_a",
+    "missing_addr_b",
+    "nonascii_a",
+    "nonascii_b",
+    "cross_script",
+    "name_addr_product",
+    "name_number_conflict",
+    "address_weak_name",
+    "cheap_score",
+    "route_count",
+    "route_exact_name",
+    "route_exact_address",
+    "route_name",
+    "route_address",
+    "route_mixed",
+    "route_grams",
+    "route_phonetic",
+    "route_bridge",
+    "candidate_count",
+    "cheap_gap_best",
+    "candidate_rank",
+    "same_name_companions",
+    "same_address_companions"
+  ],
+  "policy": {
+    "threshold": 0.67,
+    "gate": 0.77,
+    "macro_f05": 0.8920512504453955
+  },
+  "retrieval": {
+    "candidates": 64,
+    "route_k": 32,
+    "bridge": 2
+  },
+  "version": "1.0",
+  "train_country": null,
+  "audit_country": null,
+  "aliases": {
+    "mapping": {
+      "name": {},
+      "address": {
+        "telangana": "telmgan",
+        "gujarat": "gujrat",
+        "w virginia": "wv",
+        "w bengal": "wb",
+        "n carolina": "nc",
+        "maharashtra": "mharastr",
+        "haryana": "hriyana",
+        "rajasthan": "rajsthan",
+        "new york": "ny",
+        "karnataka": "krnatk",
+        "new mexico": "nm",
+        "keralam": "kerala"
+      }
+    },
+    "fit_anchors": 2398,
+    "countries": [
+      "india",
+      "us"
+    ],
+    "minimum_support": 4,
+    "evidence": [
+      {
+        "field": "address",
+        "from": "telangana",
+        "to": "telmgan",
+        "entity_support": 11,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "gujarat",
+        "to": "gujrat",
+        "entity_support": 13,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "w virginia",
+        "to": "wv",
+        "entity_support": 7,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "w bengal",
+        "to": "wb",
+        "entity_support": 22,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "n carolina",
+        "to": "nc",
+        "entity_support": 45,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "maharashtra",
+        "to": "mharastr",
+        "entity_support": 46,
+        "observed_choice_share": 0.9583333333333334
+      },
+      {
+        "field": "address",
+        "from": "haryana",
+        "to": "hriyana",
+        "entity_support": 8,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "rajasthan",
+        "to": "rajsthan",
+        "entity_support": 9,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "new york",
+        "to": "ny",
+        "entity_support": 41,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "karnataka",
+        "to": "krnatk",
+        "entity_support": 13,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "new mexico",
+        "to": "nm",
+        "entity_support": 8,
+        "observed_choice_share": 1.0
+      },
+      {
+        "field": "address",
+        "from": "keralam",
+        "to": "kerala",
+        "entity_support": 5,
+        "observed_choice_share": 1.0
+      }
+    ]
+  },
+  "training_args": {
+    "pairs": "artifacts/pairs",
+    "out": "artifacts/model",
+    "device": "GPU",
+    "iterations": 1600,
+    "depth": 7,
+    "gpu_ram_part": 0.65,
+    "threads": 4,
+    "seeds": [
+      42,
+      2026
+    ],
+    "max_fit_pairs": 300000,
+    "max_dev_pairs": 50000,
+    "ablate": true,
+    "train_country": null,
+    "audit_country": null
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0"
+}

@@ -1,0 +1,35 @@
+{
+  "all": {
+    "pairs": 13825,
+    "exact_core_name": 6734,
+    "no_shared_name_token": 1919,
+    "different_unicode_script": 1036,
+    "number_conflict_after_zero_removal": 677,
+    "core_name_ratio_below_50": 666,
+    "strong_address_weak_name": 419,
+    "compact_name_gain_10pct": 554,
+    "ocr_name_gain_10pct": 14
+  },
+  "india": {
+    "pairs": 5378,
+    "exact_core_name": 2414,
+    "no_shared_name_token": 1206,
+    "different_unicode_script": 1035,
+    "number_conflict_after_zero_removal": 103,
+    "core_name_ratio_below_50": 418,
+    "strong_address_weak_name": 285,
+    "compact_name_gain_10pct": 221,
+    "ocr_name_gain_10pct": 7
+  },
+  "us": {
+    "pairs": 8447,
+    "exact_core_name": 4320,
+    "no_shared_name_token": 713,
+    "different_unicode_script": 1,
+    "number_conflict_after_zero_removal": 574,
+    "core_name_ratio_below_50": 248,
+    "strong_address_weak_name": 134,
+    "compact_name_gain_10pct": 333,
+    "ocr_name_gain_10pct": 7
+  }
+}

@@ -1,0 +1,31 @@
+rule	country	support	true_matches	precision
+exact_name_and_address	all	1719	1717	0.9988365328679465
+exact_name_and_address	india	392	390	0.9948979591836735
+exact_name_and_address	us	1327	1327	1.0
+exact_name_shared_number	all	15218	9933	0.6527138914443422
+exact_name_shared_number	india	8838	3917	0.4431998189635664
+exact_name_shared_number	us	6380	6016	0.9429467084639498
+strong_address_weak_name	all	1410	373	0.2645390070921986
+strong_address_weak_name	india	570	235	0.41228070175438597
+strong_address_weak_name	us	840	138	0.16428571428571428
+strong_name_conflicting_number	all	88432	749	0.008469784693323684
+strong_name_conflicting_number	india	43485	130	0.0029895366218236174
+strong_name_conflicting_number	us	44947	619	0.013771775646872984
+ocr_improves_ratio	all	64	19	0.296875
+ocr_improves_ratio	india	29	9	0.3103448275862069
+ocr_improves_ratio	us	35	10	0.2857142857142857
+compact_improves_ratio	all	1361	605	0.44452608376193975
+compact_improves_ratio	india	507	203	0.40039447731755423
+compact_improves_ratio	us	854	402	0.4707259953161593
+cross_script_strong_address	all	695	552	0.7942446043165468
+cross_script_strong_address	india	694	551	0.7939481268011528
+cross_script_strong_address	us	1	1	1.0
+acronym_strong_address	all	30	30	1.0
+acronym_strong_address	india	25	25	1.0
+acronym_strong_address	us	5	5	1.0
+alias_improves_name	all	0	0	
+alias_improves_name	india	0	0	
+alias_improves_name	us	0	0	
+alias_improves_address	all	2120	907	0.42783018867924527
+alias_improves_address	india	97	58	0.5979381443298969
+alias_improves_address	us	2023	849	0.41967375185368266

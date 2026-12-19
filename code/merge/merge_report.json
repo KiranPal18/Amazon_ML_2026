@@ -1,0 +1,11 @@
+{
+  "query_rows": 1732544,
+  "france_rows_replaced": 259452,
+  "matched_edges": 5445584,
+  "candidate_edges": 27752100,
+  "france_matches_added_to_candidate_file": 31396,
+  "outputs": [
+    "matching_results.tsv",
+    "candidate_pairs.tsv"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "all": {
+    "anchors": 1790,
+    "candidate_pairs": 114068,
+    "retrieved_true_pairs": 5251,
+    "caps": {
+      "16": {
+        "pairs_not_scored": 85428,
+        "retrieved_true_pairs_lost": 94,
+        "references_losing_a_true_pair": 85
+      },
+      "24": {
+        "pairs_not_scored": 71108,
+        "retrieved_true_pairs_lost": 57,
+        "references_losing_a_true_pair": 49
+      },
+      "32": {
+        "pairs_not_scored": 56788,
+        "retrieved_true_pairs_lost": 51,
+        "references_losing_a_true_pair": 45
+      },
+      "40": {
+        "pairs_not_scored": 42481,
+        "retrieved_true_pairs_lost": 38,
+        "references_losing_a_true_pair": 33
+      },
+      "48": {
+        "pairs_not_scored": 28221,
+        "retrieved_true_pairs_lost": 30,
+        "references_losing_a_true_pair": 27
+      }
+    }
+  },
+  "india": {
+    "anchors": 701,
+    "candidate_pairs": 44637,
+    "retrieved_true_pairs": 1904,
+    "caps": {
+      "16": {
+        "pairs_not_scored": 33421,
+        "retrieved_true_pairs_lost": 53,
+        "references_losing_a_true_pair": 44
+      },
+      "24": {
+        "pairs_not_scored": 27813,
+        "retrieved_true_pairs_lost": 39,
+        "references_losing_a_true_pair": 31
+      },
+      "32": {
+        "pairs_not_scored": 22205,
+        "retrieved_true_pairs_lost": 35,
+        "references_losing_a_true_pair": 29
+      },
+      "40": {
+        "pairs_not_scored": 16610,
+        "retrieved_true_pairs_lost": 28,
+        "references_losing_a_true_pair": 23
+      },
+      "48": {
+        "pairs_not_scored": 11046,
+        "retrieved_true_pairs_lost": 22,
+        "references_losing_a_true_pair": 19
+      }
+    }
+  },
+  "us": {
+    "anchors": 1089,
+    "candidate_pairs": 69431,
+    "retrieved_true_pairs": 3347,
+    "caps": {
+      "16": {
+        "pairs_not_scored": 52007,
+        "retrieved_true_pairs_lost": 41,
+        "references_losing_a_true_pair": 41
+      },
+      "24": {
+        "pairs_not_scored": 43295,
+        "retrieved_true_pairs_lost": 18,
+        "references_losing_a_true_pair": 18
+      },
+      "32": {
+        "pairs_not_scored": 34583,
+        "retrieved_true_pairs_lost": 16,
+        "references_losing_a_true_pair": 16
+      },
+      "40": {
+        "pairs_not_scored": 25871,
+        "retrieved_true_pairs_lost": 10,
+        "references_losing_a_true_pair": 10
+      },
+      "48": {
+        "pairs_not_scored": 17175,
+        "retrieved_true_pairs_lost": 8,
+        "references_losing_a_true_pair": 8
+      }
+    }
+  }
+}

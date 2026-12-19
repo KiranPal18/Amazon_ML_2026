@@ -1,0 +1,111 @@
+{
+  "mapping": {
+    "name": {},
+    "address": {
+      "telangana": "telmgan",
+      "gujarat": "gujrat",
+      "w virginia": "wv",
+      "w bengal": "wb",
+      "n carolina": "nc",
+      "maharashtra": "mharastr",
+      "haryana": "hriyana",
+      "rajasthan": "rajsthan",
+      "new york": "ny",
+      "karnataka": "krnatk",
+      "new mexico": "nm",
+      "keralam": "kerala"
+    }
+  },
+  "fit_anchors": 2398,
+  "countries": [
+    "india",
+    "us"
+  ],
+  "minimum_support": 4,
+  "evidence": [
+    {
+      "field": "address",
+      "from": "telangana",
+      "to": "telmgan",
+      "entity_support": 11,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "gujarat",
+      "to": "gujrat",
+      "entity_support": 13,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "w virginia",
+      "to": "wv",
+      "entity_support": 7,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "w bengal",
+      "to": "wb",
+      "entity_support": 22,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "n carolina",
+      "to": "nc",
+      "entity_support": 45,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "maharashtra",
+      "to": "mharastr",
+      "entity_support": 46,
+      "observed_choice_share": 0.9583333333333334
+    },
+    {
+      "field": "address",
+      "from": "haryana",
+      "to": "hriyana",
+      "entity_support": 8,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "rajasthan",
+      "to": "rajsthan",
+      "entity_support": 9,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "new york",
+      "to": "ny",
+      "entity_support": 41,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "karnataka",
+      "to": "krnatk",
+      "entity_support": 13,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "new mexico",
+      "to": "nm",
+      "entity_support": 8,
+      "observed_choice_share": 1.0
+    },
+    {
+      "field": "address",
+      "from": "keralam",
+      "to": "kerala",
+      "entity_support": 5,
+      "observed_choice_share": 1.0
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "keep_first": 8,
+    "minimum_score": 0.35,
+    "skipped_fraction": 0.0102,
+    "true_pairs_lost": 1,
+    "india_true_pairs_lost": 1,
+    "references_losing_true_pair": 1
+  },
+  {
+    "keep_first": 8,
+    "minimum_score": 0.4,
+    "skipped_fraction": 0.0486,
+    "true_pairs_lost": 1,
+    "india_true_pairs_lost": 1,
+    "references_losing_true_pair": 1
+  },
+  {
+    "keep_first": 8,
+    "minimum_score": 0.45,
+    "skipped_fraction": 0.1777,
+    "true_pairs_lost": 5,
+    "india_true_pairs_lost": 3,
+    "references_losing_true_pair": 5
+  },
+  {
+    "keep_first": 8,
+    "minimum_score": 0.5,
+    "skipped_fraction": 0.3752,
+    "true_pairs_lost": 11,
+    "india_true_pairs_lost": 4,
+    "references_losing_true_pair": 11
+  },
+  {
+    "keep_first": 8,
+    "minimum_score": 0.55,
+    "skipped_fraction": 0.5329,
+    "true_pairs_lost": 21,
+    "india_true_pairs_lost": 7,
+    "references_losing_true_pair": 21
+  },
+  {
+    "keep_first": 16,
+    "minimum_score": 0.35,
+    "skipped_fraction": 0.0102,
+    "true_pairs_lost": 1,
+    "india_true_pairs_lost": 1,
+    "references_losing_true_pair": 1
+  },
+  {
+    "keep_first": 16,
+    "minimum_score": 0.4,
+    "skipped_fraction": 0.0486,
+    "true_pairs_lost": 1,
+    "india_true_pairs_lost": 1,
+    "references_losing_true_pair": 1
+  },
+  {
+    "keep_first": 16,
+    "minimum_score": 0.45,
+    "skipped_fraction": 0.1771,
+    "true_pairs_lost": 5,
+    "india_true_pairs_lost": 3,
+    "references_losing_true_pair": 5
+  },
+  {
+    "keep_first": 16,
+    "minimum_score": 0.5,
+    "skipped_fraction": 0.3655,
+    "true_pairs_lost": 11,
+    "india_true_pairs_lost": 4,
+    "references_losing_true_pair": 11
+  },
+  {
+    "keep_first": 16,
+    "minimum_score": 0.55,
+    "skipped_fraction": 0.4974,
+    "true_pairs_lost": 21,
+    "india_true_pairs_lost": 7,
+    "references_losing_true_pair": 21
+  },
+  {
+    "keep_first": 24,
+    "minimum_score": 0.35,
+    "skipped_fraction": 0.0102,
+    "true_pairs_lost": 1,
+    "india_true_pairs_lost": 1,
+    "references_losing_true_pair": 1
+  },
+  {
+    "keep_first": 24,
+    "minimum_score": 0.4,
+    "skipped_fraction": 0.0485,
+    "true_pairs_lost": 1,
+    "india_true_pairs_lost": 1,
+    "references_losing_true_pair": 1
+  },
+  {
+    "keep_first": 24,
+    "minimum_score": 0.45,
+    "skipped_fraction": 0.1733,
+    "true_pairs_lost": 4,
+    "india_true_pairs_lost": 3,
+    "references_losing_true_pair": 4
+  },
+  {
+    "keep_first": 24,
+    "minimum_score": 0.5,
+    "skipped_fraction": 0.3403,
+    "true_pairs_lost": 8,
+    "india_true_pairs_lost": 4,
+    "references_losing_true_pair": 8
+  },
+  {
+    "keep_first": 24,
+    "minimum_score": 0.55,
+    "skipped_fraction": 0.4366,
+    "true_pairs_lost": 15,
+    "india_true_pairs_lost": 7,
+    "references_losing_true_pair": 15
+  }
+]

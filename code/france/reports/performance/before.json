@@ -1,0 +1,142 @@
+{
+  "country": "france",
+  "anchors": 16,
+  "total_seconds": 19.449330600036774,
+  "mean_seconds": 1.2155831625022984,
+  "components": {
+    "lookup": {
+      "seconds": 0.05491920025087893,
+      "calls": 96
+    },
+    "df": {
+      "seconds": 3.1246303016669117,
+      "calls": 16025
+    },
+    "query": {
+      "seconds": 14.194897299807053,
+      "calls": 75
+    },
+    "get": {
+      "seconds": 1.4511285026092082,
+      "calls": 12853
+    },
+    "cheap": {
+      "seconds": 0.14915680314879864,
+      "calls": 7433
+    }
+  },
+  "records": [
+    {
+      "id": "S1-52492290",
+      "candidates": 64,
+      "retrieval_seconds": 3.429162100015674,
+      "features_seconds": 0.6524364000069909,
+      "total_seconds": 4.2119492999627255
+    },
+    {
+      "id": "S1-300918693",
+      "candidates": 64,
+      "retrieval_seconds": 1.6312284999876283,
+      "features_seconds": 0.4202056999783963,
+      "total_seconds": 2.051536599989049
+    },
+    {
+      "id": "S1-908053548",
+      "candidates": 64,
+      "retrieval_seconds": 0.6930402999860235,
+      "features_seconds": 0.19493279996095225,
+      "total_seconds": 0.8880705999908969
+    },
+    {
+      "id": "S1-115709905",
+      "candidates": 64,
+      "retrieval_seconds": 0.9424438999849372,
+      "features_seconds": 0.1572114999871701,
+      "total_seconds": 1.099755399976857
+    },
+    {
+      "id": "S1-914499957",
+      "candidates": 64,
+      "retrieval_seconds": 0.6901994000072591,
+      "features_seconds": 0.10563689999980852,
+      "total_seconds": 0.7959408999886364
+    },
+    {
+      "id": "S1-326579179",
+      "candidates": 64,
+      "retrieval_seconds": 0.7861616000300273,
+      "features_seconds": 0.1495058000436984,
+      "total_seconds": 0.9357749000191689
+    },
+    {
+      "id": "S1-602502284",
+      "candidates": 64,
+      "retrieval_seconds": 0.8808286000275984,
+      "features_seconds": 0.06933029997162521,
+      "total_seconds": 0.9502474999753758
+    },
+    {
+      "id": "S1-50307166",
+      "candidates": 64,
+      "retrieval_seconds": 1.224150899972301,
+      "features_seconds": 0.06877100002020597,
+      "total_seconds": 1.293010300025344
+    },
+    {
+      "id": "S1-485224683",
+      "candidates": 64,
+      "retrieval_seconds": 0.6189379999996163,
+      "features_seconds": 0.10487129999091849,
+      "total_seconds": 0.7239256000029854
+    },
+    {
+      "id": "S1-42184182",
+      "candidates": 64,
+      "retrieval_seconds": 0.7985439000185579,
+      "features_seconds": 0.09842350002145395,
+      "total_seconds": 0.897077800007537
+    },
+    {
+      "id": "S1-914767899",
+      "candidates": 64,
+      "retrieval_seconds": 0.8999029999831691,
+      "features_seconds": 0.05691730004036799,
+      "total_seconds": 0.9569113000179641
+    },
+    {
+      "id": "S1-657582161",
+      "candidates": 64,
+      "retrieval_seconds": 1.0696317999972962,
+      "features_seconds": 0.05334350001066923,
+      "total_seconds": 1.123072599992156
+    },
+    {
+      "id": "S1-221194900",
+      "candidates": 64,
+      "retrieval_seconds": 0.9365069000050426,
+      "features_seconds": 0.06636120000621304,
+      "total_seconds": 1.0029740000027232
+    },
+    {
+      "id": "S1-581115430",
+      "candidates": 64,
+      "retrieval_seconds": 0.8836789000197314,
+      "features_seconds": 0.044339400017634034,
+      "total_seconds": 0.9281188000459224
+    },
+    {
+      "id": "S1-171401307",
+      "candidates": 64,
+      "retrieval_seconds": 0.9744511000462808,
+      "features_seconds": 0.06473179999738932,
+      "total_seconds": 1.0393788000219502
+    },
+    {
+      "id": "S1-5330930",
+      "candidates": 64,
+      "retrieval_seconds": 0.4947287999675609,
+      "features_seconds": 0.05675889999838546,
+      "total_seconds": 0.551586200017482
+    }
+  ]
+}

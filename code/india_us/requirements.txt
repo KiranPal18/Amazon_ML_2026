@@ -1,0 +1,8 @@
+numpy==2.5.3
+faiss-cpu==1.15.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+cupy-cuda13x==14.2.0
+rapidfuzz==3.14.6
+torch==2.14.0
+transformers==5.17.0
