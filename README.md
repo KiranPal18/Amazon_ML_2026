@@ -51,7 +51,7 @@ The full story, including what didn't work, is in
 
 Details: [`code/india_us/README.md`](code/india_us/README.md), [`docs/india_us_results.md`](docs/india_us_results.md).
 
-### France: multi-view lexical retrieval + CatBoost
+### France: multi-view lexical retrieval + CatBoost.
 1. **Several views of each record:** ASCII, legal-suffix-stripped, native script,
    transliterated, alias, compact, OCR-relaxed and consonant forms. Numbers are
    canonicalised.
