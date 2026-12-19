@@ -1,16 +1,16 @@
 # What we tried, and how we got to the final submission
 
-The task: for every Source 1 business record, find all Source 2/3 records that refer
-to the same business. It is scored with **row-wise macro F0.5**, which weights
-precision more than recall, and singletons (no match) count as rows too. The test
-set has **1.73M queries** against **~10M targets** in US, India and France, so
-comparing every pair (~17 trillion) is impossible. Every approach is therefore
-*retrieve candidates → score pairs → threshold*.
+The task: for every Source 1 business record, find all the Source 2/3 records
+for the same business. Scoring is **row-wise macro F0.5**. It weights precision
+over recall, and rows with no match count too. The test set has **1.73M queries**
+against **~10M targets** across US, India and France. That's ~17 trillion possible
+pairs, so everything we built follows the same shape: retrieve candidates, score
+the pairs, apply a threshold.
 
 ## The short version
 
 ```
-0.755  earlier approach (user-reported, different setup)
+0.755  our first attempt (different setup)
   │
 0.769  lexical-only FAISS retrieval + XGBoost ........ candidate recall 64%
   │      └─ bottleneck: the true match was never retrieved
@@ -29,9 +29,9 @@ comparing every pair (~17 trillion) is impossible. Every approach is therefore
                    ── merged by country ──►  ~0.98 public leaderboard
 ```
 
-Local scores (0.769 → 0.890) are held-out validation macro F0.5 from our own splits.
-They are not leaderboard numbers. Rows 1–2 used 20k fit / 5k validation queries and
-rows 3–4 used 50k / 10k, so later gains include some effect from the larger sample.
+The 0.769 → 0.890 scores are macro F0.5 on our own held-out queries, not the
+leaderboard. Runs 1–2 used 20k fit / 5k validation queries and runs 3–4 used
+50k / 10k, so part of the later gain comes from the bigger sample.
 
 ---
 
@@ -39,7 +39,7 @@ rows 3–4 used 50k / 10k, so later gains include some effect from the larger sa
 
 | # | Experiment | Retrieval | Cand. recall | Val. macro F0.5 | Threshold | Report |
 |---|---|---|---:|---:|---:|---|
-| 0 | Earlier approach | — | — | 0.755 *(user-reported)* | — | — |
+| 0 | First attempt | – | – | 0.755 | – | – |
 | 1 | Lexical only | hashed char/word vectors (512-d), one FAISS index | 64.5% | 0.7687 | 0.64 | [01](training_reports/01_lexical_only.json) |
 | 2 | Multi-route lexical + Qwen3 | + name-only, address-only, exact-name blocks; Qwen3-Embedding-0.6B on 10% targets / 35% queries | 86.1% lexical → 86.4% fused | 0.8797 | 0.60 | [02](training_reports/02_lexical_routes_qwen3.json) |
 | 3 | E5-small hybrid | same lexical routes + `multilingual-e5-small` (384-d) on 25% targets / 100% queries, reciprocal-rank fusion, ≤48 cands/source | 86.2% → 88.2% | **0.8904** | 0.61 | [03](training_reports/03_e5_small.json) |
@@ -47,52 +47,49 @@ rows 3–4 used 50k / 10k, so later gains include some effect from the larger sa
 
 ### What each step taught us
 
-- **1 → 2 (+0.11 F0.5): retrieval was the real bottleneck.** With one combined
-  index, a third of the true matches never reached the classifier, so no
-  classifier could recover them. Adding separate name-only and address-only
+- **1 → 2 (+0.11 F0.5): retrieval was the bottleneck.** With one combined
+  index, a third of the true matches never reached the classifier at all. Adding separate name-only and address-only
   routes and exact-name blocks raised candidate recall from 64% to 86%. Most of
   the gain came from these lexical routes. The Qwen embeddings added only 0.3
   points of recall, because we could afford to embed only a small sample of
   records.
-- **2 → 3 (+0.011): cheaper embeddings, used everywhere.** E5-small is smaller
-  than Qwen3-0.6B, so we could encode every query and a quarter of the targets.
+- **2 → 3 (+0.011): a cheaper encoder we could run on everything.** E5-small is
+  smaller than Qwen3-0.6B, so we could encode every query and a quarter of the targets.
   Reciprocal-rank fusion rewards candidates that several routes agree on. The
   fit set also grew from 20k to 50k queries, which gave more hard negatives.
 - **3 → 4 (−0.001): a bigger encoder didn't help.** E5-base doubled the
-  embedding size and cost more GPU time. Recall and final F0.5 were essentially
-  the same (slightly lower). We kept the result as evidence and stopped scaling
-  the encoder.
+  embedding size and cost more GPU time, but recall and F0.5 came out slightly
+  lower. We stopped scaling the encoder there.
 - **Threshold tuning on the real metric.** Each run picks its probability
-  threshold by maximising row-wise macro F0.5 on the held-out queries, not pair
-  F1. Because F0.5 favours precision, the threshold settled around 0.6, with
+  threshold by maximising row-wise macro F0.5 on the held-out queries (we never
+  tuned on pair F1). Because F0.5 favours precision, the threshold settled around 0.6, with
   macro precision ≈ 0.94 and macro recall ≈ 0.80.
-- **No leakage.** Known positives are injected into the candidate lists only for
-  the fit rows, so the classifier sees every positive in training. Validation and
-  test rows get no injection, so their recall is honest.
+- **No leakage.** We inject known positives into the candidate lists of the fit
+  rows only, so the classifier sees every positive while training. Validation and
+  test rows get nothing injected, which keeps their recall honest.
 
 ### Engineering problems
 - **India was 3× slower** at inference (~30 rows/s vs 80–100 for US and France).
   India has longer records and more cross-script text. We added
   `predict --country X`, so one country can be re-run while the others' finished
   outputs are reused.
-- **LightGBM** was considered as a faster classifier but never run. Scoring was
-  not the bottleneck (retrieval and feature extraction were), and swapping would
-  have meant retraining, re-tuning the threshold and regenerating every country.
+- **LightGBM:** we thought about it for speed but never ran it. Retrieval and
+  feature extraction were the slow parts, and switching would have meant
+  retraining, re-tuning the threshold and regenerating every country.
 
 ---
 
 ## The turning point: France was holding us back
 
 We ran the E5 hybrid (experiment 4) on **all three countries** and submitted it.
-It scored **~0.95 macro F0.5 on the public leaderboard**, but that was the ceiling
-we kept hitting.
+It scored **~0.95 macro F0.5 on the public leaderboard**, and we couldn't get past that.
 
 **Hypothesis: France is the weak part.**
 - Training labels exist **only for US and India**. The XGBoost classifier and its
   0.62 threshold were never fitted or tuned on a single French example.
-- French records look different: accents, legal suffixes (SARL, SAS, EURL…),
-  `rue`/`bd`/`av` street notation. Hashed lexical features and a threshold tuned
-  on India/US text don't transfer cleanly.
+- French records look different: accents, legal suffixes (SARL, SAS, EURL…) and
+  `rue`/`bd`/`av` street notation. Lexical features and a threshold tuned on
+  India/US text don't carry over well.
 - France is 259,452 of the 1.73M test queries (15%). The metric is a macro
   average over queries, so a weak France slice pulls the whole score down.
 
@@ -100,10 +97,10 @@ we kept hitting.
 
 ## Phase 2: France-only model (CatBoost)
 
-With no French labels, the model had to transfer from US/India training data. So
-it was built around **normalisation that is language-aware but country-agnostic**:
-accent folding, legal-suffix stripping, transliteration and number
-canonicalisation. Every design choice came from EDA, not embeddings
+With no French labels, the model had to learn from US/India data and still work
+on France. So we built it around **normalisation that knows about languages but
+not about countries**: accent folding, legal-suffix stripping, transliteration and
+number canonicalisation. The design came out of EDA rather than embeddings
 (`code/france`).
 
 ### EDA findings that shaped it
@@ -118,10 +115,10 @@ Measured on 13,825 sampled true pairs ([details](../code/france/reports/CONCLUSI
 | Glued / domain-like names | 4.0% | compact-name view |
 
 ### Heuristics vs a learned model
-Simple rules were measured against real retrieved negatives before being trusted:
-exact name + address was 99.9% precise, but "strong name, conflicting number" was
-only 0.85% precise. A rule list could not handle these trade-offs, so everything
-became features for a classifier.
+We measured each simple rule against real retrieved negatives before trusting it.
+Exact name + address was 99.9% precise, but "strong name, conflicting number" was
+only 0.85% precise. A rule list couldn't handle trade-offs like that, so we turned
+every rule into a feature for a classifier.
 
 | Model (US/India audit split) | Macro F0.5 |
 |---|---:|
@@ -137,9 +134,9 @@ Candidate recall was 84.6%, which caps macro F0.5 at 0.930 for this retriever.
 
 ### Making it run on a laptop (4 GB VRAM, ~7 GB RAM)
 - **10× faster inference:** one 128-query batch went from 103.6 s to 10.1 s, with
-  byte-identical outputs. The SQLite FTS5 index had no positional data, so
-  `ORDER BY rank` did expensive work that always returned zero scores. It was
-  replaced with the equivalent row-ID order, and token frequencies were cached
+  byte-identical outputs. Our SQLite FTS5 index stored no positional data, so
+  `ORDER BY rank` did a lot of work only to return zero for every score. We
+  switched to the equivalent row-ID order and cached token frequencies
   ([PERFORMANCE.md](../code/france/reports/PERFORMANCE.md)).
 - **Deadline mode:** we also ran this pipeline on India. To finish in time we
   measured a filter that scores only the most promising candidates
@@ -158,29 +155,28 @@ submission and replaced **only the France rows** with the new model's output:
 |---|---:|---|
 | India + US | 1,473,092 | E5 hybrid + XGBoost (unchanged from the ~0.95 submission) |
 | France | 259,452 | France-only CatBoost model |
+
 [`code/merge/finalize_submission.py`](../code/merge/finalize_submission.py)
 streams both outputs and swaps in the 259,452 France rows. It adds 31,396 France
 matches to the candidate file, so every match is also a candidate, and checks
 coverage, ID prefixes and alignment ([merge_report.json](../code/merge/merge_report.json)).
 
-**Result: ~0.95 → ~0.98 macro F0.5 on the public leaderboard.** India and US were
-untouched, so the whole gain came from fixing France. That confirmed the hypothesis.
+**Result: ~0.95 → ~0.98 macro F0.5 on the public leaderboard.** We hadn't touched
+India or US, so the whole gain came from France, which confirmed the hypothesis.
 
 ## Lessons
 
-0. **Find which slice of the data is losing points.** Swapping one country's
-   predictions and changing nothing else gave our biggest leaderboard gain
-   (+0.03). That beat any change to the encoder or classifier.
-
-1. **Measure candidate recall first.** Up to the cap, it's the ceiling on
-   everything that follows. Our biggest jump (+0.11) came from retrieval, not the
-   model.
-2. **More retrieval routes beat a bigger encoder.** Name-only and address-only
+1. **Find which slice of the data is losing points.** Replacing one country's
+   predictions, with nothing else changed, gave our biggest leaderboard gain
+   (+0.03). No encoder or classifier change came close.
+2. **Measure candidate recall first.** The classifier can't do better than what
+   retrieval hands it. Our biggest local jump (+0.11) came from retrieval.
+3. **More retrieval routes beat a bigger encoder.** Name-only and address-only
    lexical routes helped much more than going from E5-small to E5-base.
-3. **Tune for the exact metric.** Row-wise macro F0.5, with singletons, rewards a
+4. **Tune for the exact metric.** Row-wise macro F0.5, with singletons, rewards a
    high threshold and a "no match" gate.
-4. **Measure heuristics, then turn them into features.** Rules that looked
+5. **Measure heuristics, then turn them into features.** Rules that looked
    obvious, such as "different street number means not a match", were wrong
    often enough to cost recall.
-5. **Profile before optimising.** The 10× France speed-up came from one SQL
-   query, not from a new model.
+6. **Profile before optimising.** The 10× France speed-up came from changing one
+   SQL query.

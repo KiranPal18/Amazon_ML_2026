@@ -1,7 +1,7 @@
 # Diagnostic conclusions
 
-Heuristic precision measured on **fit** candidate pairs, including naturally retrieved hard negatives.
-Rules overlap; precision is conditional on this candidate population and is not a leaderboard score.
+We measured heuristic precision on **fit** candidate pairs, which include naturally retrieved hard negatives.
+Rules overlap, and each precision only holds for this candidate population.
 
 | Rule | Country | Support | Precision |
 |---|---|---:|---:|
@@ -37,5 +37,5 @@ Rules overlap; precision is conditional on this candidate population and is not 
 | alias_improves_address | us | 2023 | 0.4197 |
 
 Retrieval pair recall: 84.6392%; oracle macro F0.5 ceiling: 0.930393.
-Up to 200 missed true links with raw fields and features are saved for inspection.
-Low-support precision estimates should not become automatic match rules. Numeric mismatches and name aliases remain model evidence.
+We saved up to 200 missed true links, with raw fields and features, for inspection.
+Rules with low support are too uncertain to become automatic match rules. Numeric mismatches and name aliases stay as model features.

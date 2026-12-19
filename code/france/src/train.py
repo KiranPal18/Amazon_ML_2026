@@ -151,7 +151,7 @@ def train(args):
                            "cal_pred":cp,"audit_pred":ap})
         del train_pool,dev_pool,X
         gc.collect()
-    # Selection sees calibration only. Audit never changes the selected bundle.
+    # Pick the model on calibration only; audit is just for reporting.
     best=max(candidates,key=lambda c:c["policy"]["macro_f05"])
     bundle={"selected":best["name"],"models":best["models"],"features":best["features"],
             "policy":best["policy"],"retrieval":{k:prep[k] for k in ("candidates","route_k","bridge")},

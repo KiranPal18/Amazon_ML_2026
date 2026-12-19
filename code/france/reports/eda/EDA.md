@@ -2,7 +2,7 @@
 
 Random seed 2026; 4,000 uniformly reservoir-sampled train anchors.
 
-Counts below are exact full-file counts. Positive-pair patterns are sample estimates.
+File counts below are exact full-file counts. Positive-pair patterns are estimates from the sample.
 
 | File | Rows | Countries |
 |---|---:|---|
@@ -31,4 +31,4 @@ Ground-truth anchors: 2,206,821; singletons: 123,247 (5.58%).
 | cross_script_name | 1,994 | 14.42% |
 | strong_address_weak_name | 650 | 4.70% |
 
-These are positive-pair statistics, not heuristic precision estimates. Negative retrieval examples are required before trusting any matching rule.
+These patterns describe true pairs only. We need negative retrieval examples before we can estimate any matching rule's precision.

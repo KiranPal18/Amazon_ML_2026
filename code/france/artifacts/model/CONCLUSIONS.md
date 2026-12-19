@@ -1,6 +1,6 @@
 # Experiment conclusions
 
-Model and thresholds were selected on calibration anchors. Audit anchors were used only for this final report.
+We selected the model and thresholds on calibration anchors. Audit anchors were used only for this final report.
 
 | Variant | Calibration macro F0.5 | Audit macro F0.5 |
 |---|---:|---:|
@@ -12,10 +12,10 @@ Model and thresholds were selected on calibration anchors. Audit anchors were us
 
 Selected by calibration: **full**; policy: {'threshold': 0.67, 'gate': 0.77, 'macro_f05': 0.8920512504453955}.
 
-A calibration improvement is evidence for this split, not a guaranteed leaderboard improvement. France remains unlabeled.
+These scores hold for this US/India split. France has no labels, so we can't measure it.
 
-Audit anchors with any mismatch: 592; all mismatches are in audit_errors.json.
-Feature importance is descriptive; feature-removal ablations provide stronger evidence of incremental value.
-- Full minus basic: +0.023564 calibration macro F0.5. The extra feature group helped on calibration.
-- Full minus no_numeric: +0.005675 calibration macro F0.5. The extra feature group helped on calibration.
-- Full minus no_script: +0.000084 calibration macro F0.5. The extra feature group helped on calibration.
+592 audit anchors had at least one mismatch; all of them are listed in audit_errors.json.
+Feature importance is descriptive. The removal ablations below are better evidence of what each feature group adds. Every group improved calibration macro F0.5:
+- Full minus basic: +0.023564 calibration macro F0.5.
+- Full minus no_numeric: +0.005675 calibration macro F0.5.
+- Full minus no_script: +0.000084 calibration macro F0.5.

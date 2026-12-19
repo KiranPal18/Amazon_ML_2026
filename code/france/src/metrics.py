@@ -17,7 +17,7 @@ def decode_group(ids, probabilities, threshold, gate=0.):
 
 
 def evaluate(meta, frame, probabilities, threshold, gate=0.):
-    # Frame order is not assumed; all reference rows, even zero-candidate rows, count.
+    # Don't rely on frame order; every reference row counts, even with zero candidates.
     pred={}
     for aid,t,p in zip(frame["anchor"],frame["target"],probabilities):
         pred.setdefault(aid,[]).append((t,float(p)))
@@ -40,7 +40,7 @@ def evaluate(meta, frame, probabilities, threshold, gate=0.):
 
 
 def tune(meta,frame,probabilities):
-    # Vectorized macro score: efficient even on millions of candidate pairs.
+    # Vectorized so it stays fast on millions of candidate pairs.
     ids={m["id"]:i for i,m in enumerate(meta)}
     if not ids:
         raise ValueError("No calibration anchors")

@@ -1,16 +1,16 @@
-# Amazon ML Challenge 2026 — France-only entity-resolution run
+# Amazon ML Challenge 2026: France entity resolution
 
-This repository contains the full original entity-resolution model and a **France-only output slice**. It uses the trained `full` CatBoost model, its saved 64-candidate retrieval pipeline, the original 0.67 match threshold and 0.77 reference-level gate. The France checkpoints were produced with full candidate scoring. The later deadline filter is not used for France.
+This folder holds our full entity-resolution model and the France-only slice of our submission. For France we used the trained `full` CatBoost model, its saved 64-candidate retrieval pipeline, the 0.67 match threshold and the 0.77 reference-level gate. Every France checkpoint was produced with full candidate scoring. The deadline filter we added later was not used for France.
 
-**Scope:** This method supplies the **France component of the combined team submission**; a teammate's embedding-based method supplies India and US. France was run separately because the available time, RAM and laptop compute budget were limited. Its **259,452 France references** combine with **809,986 India** and **663,106 US** references to cover all **1,732,544 test references**. Both the matching and candidate files must be combined using the same country routing. The France slice alone is incomplete for portal upload. France has no labeled training data; there is no France validation or leaderboard score in this report. See [README_COMBINED_HANDOFF.md](README_COMBINED_HANDOFF.md) for the merge and packaging instructions.
+**Scope:** We split the team submission by country. This pipeline produced France, and our E5 embedding pipeline produced India and US. We ran France on its own because we were short on time, RAM and laptop compute. Its **259,452 France references** plus **809,986 India** and **663,106 US** references cover all **1,732,544 test references**. The France slice can't be uploaded by itself: the matching and candidate files both had to be combined using the same country routing. France has no labeled training data, so we have no France validation or leaderboard score. [How the France output was combined](README_COMBINED_HANDOFF.md) describes the merge.
 
 ## Data and EDA
 
-The full census counted 2,206,821 training references, 5,034,616 Source 2 records and 5,285,603 Source 3 records. The test set has 1,732,544 references, 4,887,273 Source 2 records and 5,082,316 Source 3 records. Test references comprise 663,106 US, 809,986 India and 259,452 France. Training labels cover US and India only.
+The full census counted 2,206,821 training references, 5,034,616 Source 2 records and 5,285,603 Source 3 records. The test set has 1,732,544 references, 4,887,273 Source 2 records and 5,082,316 Source 3 records. Test references split into 663,106 US, 809,986 India and 259,452 France. Training labels cover US and India only.
 
-A uniform 4,000-reference training sample supplied 13,825 positive pairs for descriptive analysis. The full training labels contain 123,247 references with no matches (5.58%); match counts range from zero to eleven. This supports explicit no-match handling and multiple matches per reference.
+A uniform 4,000-reference training sample gave us 13,825 positive pairs for descriptive analysis. In the full training labels, 123,247 references have no match (5.58%), and match counts range from zero to eleven. So the model has to handle references with no match as well as references with several.
 
-Final-normalization findings on those 13,825 pairs:
+What we found on those 13,825 pairs after final normalization:
 
 | Observation | Count | Consequence |
 |---|---:|---|
@@ -22,25 +22,25 @@ Final-normalization findings on those 13,825 pairs:
 | Compact-name view improves similarity by >0.10 | 554 (4.01%) | Keep a compact view for glued/domain-like names. |
 | OCR view improves similarity by >0.10 | 14 (0.10%) | Keep OCR relaxation as a small supporting signal, not a primary rule. |
 
-These measurements describe sampled true pairs. They are not independent, and do not establish precision on unseen records. The earlier rough “cross-script” and postcode-like counts used broader proxies; the figures above use final Unicode script and zero-normalized number views.
+These counts come from true pairs only and the rows are not independent of each other, so they tell us nothing about precision on unseen records. Our first rough "cross-script" and postcode-like counts used broader proxies. The table uses the final Unicode script and zero-normalized number views.
 
 ## Resolution approach
 
-1. **Keep several views of each record.** The pipeline retains the original text and creates normalized ASCII, legal-suffix-reduced, native-script, alias, compact, OCR-relaxed, and consonant views. It standardizes common street abbreviations and canonicalizes numbers so `005` and `5` agree. It does not infer that all long numbers are postcodes.
-2. **Retrieve candidates through independent routes.** A disk-backed SQLite index combines exact core-name and address-key lookup with rare name tokens, address-token combinations, name/address intersections, name trigrams, and consonant forms. A single bounded bridge step adds records that share a strong candidate's name or address. Every bridge result is compared directly with the original reference; matches are not inherited by transitivity. Candidate selection preserves representation from Sources 2 and 3 and is capped at 64 records per reference.
-3. **Measure heuristics; do not turn weak rules into automatic matches.** On fit candidate pairs, exact name-and-address agreement had 99.88% precision (1,719 examples). Strong name with a conflicting number had only 0.85% precision (88,432 examples). Strong address with a weak name had 26.45% precision overall, with different US/India behavior. Cross-script plus strong-address agreement had 79.42% precision over 695 examples, 694 of them in India. Low-support acronym results are not dependable standalone rules. These precisions are conditional on the sampled candidate set, not leaderboard estimates.
-4. **Score with CatBoost.** The selected `full` model is an ensemble of two small models (`full_42.cbm` and `full_2026.cbm`) using 95 numeric features. The features cover name/address edit and token similarity; IDF-weighted token overlap; native, transliterated, alias, compact, OCR and consonant agreement; acronym evidence; number overlap/conflict; route and rank; and candidate-group context. Record IDs are not matching features. A predicted pair must pass probability 0.67 and its reference must have a top probability of at least 0.77. No one-to-one constraint is imposed.
-5. **Select features with validation ablations.** The heuristic-only baseline scored calibration/audit macro F0.5 of 0.767343/0.765479. A basic similarity model reached 0.868487/0.865800. Removing numeric features gave 0.886377/0.890181; removing script features gave 0.891967/0.897799. The selected full feature set scored **0.892051 calibration** and **0.899172 audit** macro F0.5. This supports retaining numeric and script evidence, though the script-feature gain over the no-script model was only 0.000084 on calibration. Feature importance is descriptive, not causal.
+1. **Keep several views of each record.** We keep the original text and add normalized ASCII, legal-suffix-reduced, native-script, alias, compact, OCR-relaxed and consonant views. Common street abbreviations are standardized, and numbers are canonicalized so `005` and `5` agree. We don't assume every long number is a postcode.
+2. **Retrieve candidates through independent routes.** A disk-backed SQLite index combines exact core-name and address-key lookup with rare name tokens, address-token combinations, name/address intersections, name trigrams and consonant forms. One bounded bridge step adds records that share a strong candidate's name or address. Each bridged record is still compared directly with the original reference, so matches are never inherited by transitivity. Candidate selection keeps records from both Source 2 and Source 3 and caps the list at 64 per reference.
+3. **Measure heuristics before trusting them.** On fit candidate pairs, exact name-and-address agreement had 99.88% precision (1,719 examples). Strong name with a conflicting number had only 0.85% precision (88,432 examples). Strong address with a weak name reached 26.45% overall, and US and India behaved differently. Cross-script plus strong-address agreement reached 79.42% over 695 examples, 694 of them in India. Acronym rules had too little support to use alone. All of these precisions are measured on the sampled candidate set. We fed these signals to the classifier as features and did not turn any weak rule into an automatic match.
+4. **Score with CatBoost.** The selected `full` model is an ensemble of two small models (`full_42.cbm` and `full_2026.cbm`) over 95 numeric features. The features cover name/address edit and token similarity; IDF-weighted token overlap; native, transliterated, alias, compact, OCR and consonant agreement; acronym evidence; number overlap/conflict; route and rank; and candidate-group context. Record IDs are not used as features. A predicted pair must have probability of at least 0.67, and its reference's top probability must be at least 0.77. We don't force one-to-one matching.
+5. **Select features with ablations.** The heuristic-only baseline scored 0.767343/0.765479 calibration/audit macro F0.5. A basic similarity model reached 0.868487/0.865800. Removing numeric features gave 0.886377/0.890181, and removing script features gave 0.891967/0.897799. The full feature set scored **0.892051 calibration** and **0.899172 audit** macro F0.5. We kept numeric and script features, although script features added only 0.000084 on calibration over the no-script model.
 
-The reference split is grouped by normalized brand-like keys to reduce name leakage: approximately 60% fit, 15% development, 15% calibration and 10% audit. Early stopping uses development data; threshold and model selection use calibration. Audit is reported separately and was not used to select the model. The audited sample contained 1,219 references; 592 had at least one mismatch. France remains an unseen country with no local ground truth.
+We split references by normalized brand-like keys so the same name can't leak across partitions: roughly 60% fit, 15% development, 15% calibration and 10% audit. Early stopping used development data, and threshold and model selection used calibration. We only looked at audit for the final report. The audit set had 1,219 references, and 592 of them had at least one mismatch.
 
-For the saved US/India training candidate set, pair recall was 84.64% overall (78.68% India; 88.68% US), with an oracle macro F0.5 ceiling of 0.930393. Retrieval therefore remains the main recall limit: the classifier cannot recover a true record absent from its candidates. These are training validation diagnostics, not France or leaderboard measurements.
+On the saved US/India training candidates, pair recall was 84.64% overall (78.68% India; 88.68% US), which caps oracle macro F0.5 at 0.930393. Retrieval is the main recall bottleneck, since the classifier can't recover a true record that never made it into the candidate list.
 
 ## France run and hardware limits
 
-The final France slice was generated with the original full-scoring model and all retrieved candidates. Its completed prediction folder contains 2,027 batches covering 259,452 references. Existing full-scoring France checkpoint files were compared against the original implementation; one 128-reference batch reproduced the candidate, match and score TSVs byte-for-byte. France model quality cannot be measured because test labels are withheld.
+We generated the final France slice with the full-scoring model over all retrieved candidates. The finished prediction folder has 2,027 batches covering 259,452 references. We checked the existing France checkpoints against the original implementation: rerunning one 128-reference batch reproduced its candidate, match and score TSVs byte for byte.
 
-The machine has an RTX 3050 Laptop GPU with 4 GB of VRAM and about 7.34 GiB usable system RAM. GPU support was used for model fitting; retrieval and these batched predictions are CPU/SQLite bound. Time and RAM limits motivated running and exporting France separately. The earlier E5-small and E5-base hybrid validations (0.89043 and 0.88942 macro F0.5) were user-reported experiments on different splits, so their scores should not be compared directly with this CatBoost evaluation.
+We worked on an RTX 3050 Laptop GPU with 4 GB of VRAM and about 7.34 GiB of usable RAM. The GPU was used for model fitting. Retrieval and batched prediction are bound by CPU and SQLite. These limits are why we ran and exported France separately. Our earlier E5-small and E5-base hybrid experiments scored 0.89043 and 0.88942 macro F0.5, but on different splits, so those scores can't be compared directly with the CatBoost results.
 
 ## France-only files and reproducibility
 
@@ -50,18 +50,18 @@ From Windows PowerShell in the project folder, run:
 powershell -ExecutionPolicy Bypass -File scripts/run_france_original.ps1 -Workers 1
 ```
 
-The script reuses the existing test index, trained model and France checkpoints; prediction is restricted to `france`, and it does not enable the deadline filter. It exports and validates two files under `output/france_only_original/`:
+The script reuses the existing test index, trained model and France checkpoints. It predicts only `france` and leaves the deadline filter off. It exports and validates two files under `output/france_only_original/`:
 
 - `matching_results.tsv`: header `source1_entity_id<TAB>matched_entity_ids`.
 - `candidate_pairs.tsv`: header `source1_entity_id<TAB>candidate_entity_ids`.
 
-Each file has one row for every France Source 1 record, including an empty ID list when there is no prediction. Lists are comma-separated, contain no duplicate IDs, and matches are a subset of the scored candidate list. The country exporter checks reference coverage and ID existence against the supplied test index. `provenance.json` records that this is a France-only full-scoring slice. The existing `output/france_comparison.tsv` contains only the older matching column; use the two-file folder above when both files are needed.
+Each file has one row for every France Source 1 record, with an empty ID list when there is no prediction. Lists are comma-separated with no duplicate IDs, and every match also appears in the scored candidate list. The country exporter checks reference coverage and that every ID exists in the supplied test index. `provenance.json` marks the output as a France-only full-scoring slice. The older `output/france_comparison.tsv` has only the matching column, so use the two-file folder above when you need both files.
 
-The portal upload is the combined **matching_results.tsv** covering all **1,732,544 test references**. The final submission ZIP also requires the combined **candidate_pairs.tsv**. For this team submission, combine this France slice with the teammate's India/US files following [README_COMBINED_HANDOFF.md](README_COMBINED_HANDOFF.md); preserve each method's actual scored candidate sets.
+The portal upload is the combined **matching_results.tsv** covering all **1,732,544 test references**, and the final submission ZIP also needs the combined **candidate_pairs.tsv**. We built both by merging this France slice with the India/US files from our E5 pipeline. See [How the France output was combined](README_COMBINED_HANDOFF.md).
 
 ## Reproduce the full training evaluation
 
-These commands document the original training workflow; **they are not run by the France-only script**:
+These commands are the original training workflow. **The France-only script does not run them**:
 
 ```powershell
 .\.venv\Scripts\python.exe -u -m src.eda --sample 4000
@@ -73,4 +73,4 @@ These commands document the original training workflow; **they are not run by th
 .\.venv\Scripts\python.exe -u -m src.diagnose
 ```
 
-Reported counts, EDA, heuristic diagnostics, feature ablations, errors, licenses and speed checks are saved in `reports/eda/`, `reports/diagnostics/`, `artifacts/model/`, `reports/PERFORMANCE.md` and `reports/CONCLUSIONS.md`. No business lookup, geocoding, external data enrichment, or pretrained text model is used in the selected CatBoost pipeline. CatBoost is Apache 2.0 licensed.
+Counts, EDA, heuristic diagnostics, feature ablations, errors, licenses and speed checks are saved in `reports/eda/`, `reports/diagnostics/`, `artifacts/model/`, `reports/PERFORMANCE.md` and `reports/CONCLUSIONS.md`. The selected CatBoost pipeline uses no business lookup, geocoding, external data enrichment or pretrained text model. CatBoost is Apache 2.0 licensed.

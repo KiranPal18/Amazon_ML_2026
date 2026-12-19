@@ -106,7 +106,7 @@ def build_compact(index):
         sorted_hashes[sl]=hashes[ix]; sorted_values[sl]=values[ix]
     for array in (hashes,values,sorted_hashes,sorted_values):
         array.flush(); array._mmap.close()
-    # Remove only these explicitly named, newly created intermediate files.
+    # Only delete the temp files we just created here.
     (root/'hashes_unsorted.npy').unlink(); (root/'values_unsorted.npy').unlink()
     dump(root/'complete.json',{'identity':identity(index),'tokens':n,'seconds':time.perf_counter()-start})
     log(f'Compact frequency cache ready in {time.perf_counter()-start:.1f}s')

@@ -1,4 +1,4 @@
-"""Keep original evidence; normalized views are features, never identity rules."""
+"""Normalized views of each record. They feed features; they never decide a match on their own."""
 from __future__ import annotations
 
 import re

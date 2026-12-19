@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Build final TSVs using saved predictions and the France heuristic output.
 
-This script is intentionally standard-library-only and streams the large TSVs.
-It does not train or run any model.
+Standard library only, and it streams the large TSVs. No model is trained or run here.
 """
 
 from __future__ import annotations

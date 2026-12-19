@@ -1,69 +1,65 @@
-# Amazon ML Challenge: Entity Resolution Results Report
+# India/US results: E5 hybrid retrieval + XGBoost
 
-**Workspace:** repository root  
-**Report prepared:** 2026-09-28  
-**Scope:** Pipeline design, saved validation results, test prediction outputs, runtime observations, and remaining considerations.
+This is our write-up of the pipeline in `code/india_us`, which produced the
+India and US rows of our final Amazon ML Challenge submission.
 
-## Executive summary
+## Summary
 
-The current solution combines lexical and semantic retrieval to generate likely
-entity matches, then scores candidate pairs with an XGBoost classifier trained
-on the RTX 4060. It uses the frozen `intfloat/multilingual-e5-base` encoder for
-768-dimensional semantic embeddings, a deterministic sample of target records
-for dense retrieval, and full-corpus lexical retrieval. The pipeline tunes its
-decision threshold on a held-out validation subset using the challenge's
-row-wise macro F0.5 metric.
+The pipeline combines lexical and semantic retrieval to find likely entity
+matches, then scores candidate pairs with an XGBoost classifier we trained on
+our RTX 4060. Dense retrieval uses the frozen `intfloat/multilingual-e5-base`
+encoder (768 dimensions) over a deterministic sample of target records, and
+lexical retrieval covers the full corpus. We tune the decision threshold on a
+held-out validation subset with the challenge's row-wise macro F0.5.
 
-The recorded E5-base validation macro F0.5 is **0.88942**. The preceding E5-small
-run recorded **0.89043** on the same reported fit and validation sample sizes.
-Thus E5-base did not improve the measured validation score; its score is lower
-by about **0.00100**. E5-base did increase candidate recall after rank fusion,
-from lexical-only **86.18%** to **88.14%**, but this retrieval gain did not
-translate into a higher final validation F0.5.
+E5-base reached a validation macro F0.5 of **0.88942**. Our earlier E5-small run
+reached **0.89043** on the same fit and validation sample sizes, so E5-base came
+out about **0.00100** lower. It did raise candidate recall after rank fusion,
+from **86.18%** (lexical only) to **88.14%**, but that retrieval gain did not
+carry through to final validation F0.5.
 
-The latest recorded test artifacts contain completed country results for the
-US, France, and India. The two submission TSVs each contain 1,732,545 lines,
-including a header, corresponding to 1,732,544 Source 1 test records. The user
-reported that India prediction was substantially slower (about 30 rows/second)
-than the US and France (about 80–100 rows/second). A country-only prediction
-option was added so one country can be regenerated while compatible completed
-country outputs are reused.
+Our latest test artifacts contain completed results for the US, France, and
+India. Each submission TSV has 1,732,545 lines: a header plus one row for each
+of the 1,732,544 Source 1 test records. India prediction ran much slower than
+the others (about 30 rows/second, against about 80–100 for the US and France),
+so we added a country-only prediction option. It regenerates one country and
+reuses the compatible finished outputs for the rest.
 
-## Pipeline implemented
+## Pipeline
 
 ### 1. Record preparation and lexical retrieval
 
-The pipeline uses the existing normalized record serialization and hashed
-character/word lexical representation. FAISS indexes support retrieval over
-combined name/address, name-only, and address-only signals, with exact-name
-blocks as an additional route. These indexes cover the full target tables and
-remain available for records not selected into the dense target bank.
+We reuse our normalized record serialization and hashed character/word lexical
+representation. FAISS indexes cover combined name/address, name-only, and
+address-only retrieval, and exact-name blocks add one more route. These indexes
+cover the full target tables, so records left out of the dense bank can still
+be found.
 
 ### 2. Semantic retrieval
 
 The dense encoder is the frozen `intfloat/multilingual-e5-base` model, pinned
 to a specific Hugging Face revision. It produces normalized 768-dimensional
-vectors using E5's `query:` and `passage:` prefixes. The target bank uses a
-deterministic 25% sample to control storage and indexing cost; Source 1 queries
-are encoded at a 100% rate. FAISS finds semantic neighbors within country and
-source partitions.
+vectors using E5's `query:` and `passage:` prefixes. The target bank holds a
+deterministic 25% sample to keep storage and indexing cheap, while Source 1
+queries are encoded at a 100% rate. FAISS finds semantic neighbors within each
+country and source partition.
 
 ### 3. Candidate fusion and pair scoring
 
-Lexical and semantic candidate routes are combined through reciprocal-rank
-fusion. The pipeline keeps at most 48 candidates per target source. The
-candidate pairs are described by lexical, semantic, name, address, numeric
-agreement/conflict, rank, and missing-field features. A CUDA XGBoost binary
-classifier scores the pairs. During fitting, known positive pairs are injected
-only into fitting rows; validation and test rows do not receive this injection.
+We merge the lexical and semantic routes with reciprocal-rank fusion and keep at
+most 48 candidates per target source. Each candidate pair gets lexical,
+semantic, name, address, numeric agreement/conflict, rank, and missing-field
+features, and a CUDA XGBoost binary classifier scores it. During fitting we
+inject known positive pairs into the fitting rows only. Validation and test rows
+never get this injection.
 
 ### 4. Validation and threshold selection
 
-The saved E5-base run used 50,000 Source 1 rows for fitting and 10,000 separate
-rows for validation. A global prediction threshold was selected to maximize
-row-wise macro F0.5 over the held-out validation set. The selected E5-base
-threshold was **0.62**. The saved model reached iteration **599** of the
-configured 600 rounds. Validation checkpoints were recorded every 50 rounds.
+The saved E5-base run fit on 50,000 Source 1 rows and validated on 10,000
+separate rows. We picked one global prediction threshold to maximize row-wise
+macro F0.5 on the held-out set, which landed at **0.62**. The saved model
+reached iteration **599** of the configured 600 rounds, with validation
+checkpoints every 50 rounds.
 
 ## Validation results
 
@@ -87,19 +83,17 @@ The E5-base report also records:
 - **XGBoost device:** `cuda:0`.
 - **Validation positives:** 27,610 predicted true matches among 34,737 true matches.
 
-The retrieval change added approximately **1.96 percentage points** of
-candidate recall over the lexical route. The end-to-end validation score was
-nevertheless marginally lower than E5-small. A larger embedding dimension alone
-does not guarantee a better classifier score.
+E5 retrieval added about **1.96 percentage points** of candidate recall over the
+lexical route, yet the end-to-end validation score was slightly lower than
+E5-small. The bigger embedding alone did not give us a better classifier score.
 
-The earlier score of **0.755** was reported by the user for a previous
-approach. It should not be treated as directly comparable to these saved
-validation metrics unless it was measured on the same split and with the same
-metric implementation.
+An earlier approach of ours scored **0.755**. That number may not come from the
+same split or metric implementation, so we don't compare it directly with the
+results above.
 
 ## Test predictions and files
 
-The latest inspected query manifest listed these Source 1 country partitions:
+The latest query manifest we inspected listed these Source 1 country partitions:
 
 | Country | Source 1 test rows | Prediction result |
 |---|---:|---|
@@ -110,27 +104,25 @@ The latest inspected query manifest listed these Source 1 country partitions:
 
 The generated files are:
 
-- `output/matching_results.tsv` — predictions submitted as entity matches.
-- `output/candidate_pairs.tsv` — candidate IDs considered by the classifier.
+- `output/matching_results.tsv`: predicted entity matches for submission.
+- `output/candidate_pairs.tsv`: candidate IDs the classifier considered.
 
-At the latest artifact inspection, both files had 1,732,545 lines: one header
-plus one row per Source 1 test entity. This is a row-count check; it does not by
-itself establish that a separate submission validator was run after the final
-country-only prediction.
+At our last check, both files had 1,732,545 lines: one header plus one row per
+Source 1 test entity.
 
-## Inference performance and country-only reruns
+## Inference speed and country-only reruns
 
-The user observed roughly 80–100 rows/second for the US and France, and about
-30 rows/second for India. India has 809,986 query rows, about 1.22 times the US
-count, so query count alone does not explain the lower rate. Country-specific
-target-bank size, record length, and retrieval/feature work can also affect
-throughput. The run did not include per-stage timing sufficient to identify
-which operation dominates India's runtime.
+We saw roughly 80–100 rows/second for the US and France and about 30
+rows/second for India. India has 809,986 query rows, about 1.22 times the US
+count, so query count alone doesn't explain the gap. Per-country target-bank
+size, record length, and retrieval/feature work can also affect throughput. We
+didn't log per-stage timings, so we can't say which step dominates India's
+runtime.
 
-The CLI now supports `predict --country India`. It recomputes the selected
-country and reuses compatible completed outputs for the other countries when
-their model, report, query partition, E5 banks, and retrieval settings match.
-For the RTX 4060, the suggested larger-batch command is:
+The CLI supports `predict --country India`. It recomputes that country and
+reuses the finished outputs for the other countries when their model, report,
+query partition, E5 banks, and retrieval settings match. On the RTX 4060, the
+larger-batch command is:
 
 ```bash
 cd amazon_ml
@@ -145,45 +137,37 @@ python code/india_us/run.py predict \
   --max-candidates-per-source 48
 ```
 
-The larger batch settings can improve throughput but do not guarantee a speedup.
-If overall inference runs out of memory, reduce `--inference-batch-size` to
-1024. The E5 encoder reduces its internal batch after a CUDA out-of-memory
-event. A country prediction is written atomically after that whole country
-finishes; an interrupted partial country file is not resumed from its last row.
+Larger batches can speed things up but aren't guaranteed to. If overall
+inference runs out of memory, drop `--inference-batch-size` to 1024. The E5
+encoder shrinks its internal batch after a CUDA out-of-memory event. Each
+country's predictions are written atomically once the whole country finishes,
+so an interrupted country is not resumed from its last row.
 
-## LightGBM consideration
+## Why we stayed with XGBoost
 
-The current pair checkpoint is an XGBoost model. It cannot be loaded directly as
-a LightGBM model: XGBoost documents its own model I/O format, while LightGBM
-loads and saves its own Booster format ([XGBoost model I/O](https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html),
-[LightGBM Booster API](https://lightgbm.readthedocs.io/en/latest/pythonapi/lightgbm.Booster.html)).
-Keeping the E5 encoder, target banks, and candidate-generation artifacts while
-switching classifiers is possible, but requires training a new LightGBM pair
-classifier and retuning the validation threshold. For a
-consistent submission, all country predictions would then need to be generated
-with that classifier and threshold; combining old XGBoost country outputs with
-new LightGBM output for India would mix models.
+We considered switching the pair classifier to LightGBM, mainly to speed up
+India, and decided against it:
 
-Changing classifiers also may not resolve India's end-to-end runtime. The
-current run does not measure E5 encoding, FAISS search, feature calculation,
-and classifier scoring separately. LightGBM could only accelerate the scoring
-share, not automatically the entire retrieval and feature-generation path.
-The present completed XGBoost predictions should be retained unless a separate
-LightGBM validation experiment shows a worthwhile score or speed benefit.
+- The XGBoost checkpoint can't be loaded as a LightGBM model; each library has
+  its own format ([XGBoost model I/O](https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html),
+  [LightGBM Booster API](https://lightgbm.readthedocs.io/en/latest/pythonapi/lightgbm.Booster.html)).
+  We could keep the E5 encoder, target banks, and candidate artifacts, but we
+  would have to train a new classifier and retune the threshold.
+- A consistent submission would then need every country regenerated with the
+  new model and threshold. Swapping only India would mix two models.
+- We never timed E5 encoding, FAISS search, feature calculation, and classifier
+  scoring separately. LightGBM could only speed up the scoring part.
 
-## Current status and practical next steps
+Without a LightGBM validation run showing a real score or speed gain, we kept
+the completed XGBoost predictions.
 
-1. The E5-base model, FAISS banks, XGBoost pair model, validation report, and
-   three country prediction results are present in the workspace.
-2. The submission TSVs cover the full recorded test row count.
-3. The E5-base validation score is marginally below E5-small, despite higher
-   fused candidate recall.
-4. Run the challenge's official submission validator against both output files
-   if it has not already been run after the last prediction update.
-5. Do not replace the classifier only for India. If testing LightGBM, use the
-   same held-out split and candidate-generation settings, compare validation
-   macro F0.5, then regenerate every country only if the new classifier is
-   selected.
+## Outcome
+
+The E5-base predictions covered all 1,732,544 test rows, and this three-country
+submission scored about 0.95 on the public leaderboard. We later replaced the
+France rows with output from a separate CatBoost model (see
+`docs/EXPERIMENTS.md`), and the combined submission scored about 0.98. The India
+and US rows in that final submission come from this pipeline.
 
 ## Artifact references
 
