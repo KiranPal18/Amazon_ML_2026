@@ -111,6 +111,9 @@ files are written to `code/merge/output/`.
 - India/US: RTX 4060 (CUDA XGBoost, E5 encoding)
 - France: RTX 3050 Laptop (4 GB VRAM) with about 7 GB RAM, which is why France ran as a separate CPU/SQLite job.
 
+## Note: 
+Kindly take note that our experimentations were limited by the compute available to us.
+
 ## Licence
 Code: MIT ([LICENSE](LICENSE)). Models used: multilingual-E5 (MIT), XGBoost and CatBoost (Apache 2.0).
 See [`code/france/THIRD_PARTY.md`](code/france/THIRD_PARTY.md).
